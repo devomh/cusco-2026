@@ -1,0 +1,8042 @@
+[
+ {
+  "id": "r1327697",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 1030.7
+ },
+ {
+  "id": "r2778816",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 2201.5
+ },
+ {
+  "id": "r3421914",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 689.0
+ },
+ {
+  "id": "r3421915",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 449.1
+ },
+ {
+  "id": "r3616285",
+  "name": "Palacio Nazarenas",
+  "height": 7.28,
+  "source": "estimated",
+  "area": 1892.2
+ },
+ {
+  "id": "r3616286",
+  "name": "Monasterio",
+  "height": 6.33,
+  "source": "estimated",
+  "area": 3951.5
+ },
+ {
+  "id": "r4461413",
+  "name": "Monasterio de Santa Catalina de Sena",
+  "height": 9.82,
+  "source": "estimated",
+  "area": 4105.9
+ },
+ {
+  "id": "r4568744",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 1506.2
+ },
+ {
+  "id": "r7087477",
+  "name": "Claustro de la Merced",
+  "height": 10.77,
+  "source": "estimated",
+  "area": 2511.0
+ },
+ {
+  "id": "r7229770",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 2045.7
+ },
+ {
+  "id": "r7229772",
+  "name": "Colegio Nacional de Ciencias",
+  "height": 9.82,
+  "source": "estimated",
+  "area": 2156.1
+ },
+ {
+  "id": "r8261729",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 9185.4
+ },
+ {
+  "id": "r8261751",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 815.6
+ },
+ {
+  "id": "r8261752",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 702.8
+ },
+ {
+  "id": "r8261761",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 1800.4
+ },
+ {
+  "id": "r8261769",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 1239.7
+ },
+ {
+  "id": "r8261770",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 906.4
+ },
+ {
+  "id": "r8261812",
+  "name": "Museo de Arte Religioso",
+  "height": 6.65,
+  "source": "estimated",
+  "area": 2126.2
+ },
+ {
+  "id": "r8261813",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 554.1
+ },
+ {
+  "id": "r8261819",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 381.6
+ },
+ {
+  "id": "r8261820",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 876.5
+ },
+ {
+  "id": "r8262152",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 607.7
+ },
+ {
+  "id": "r8262153",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 456.2
+ },
+ {
+  "id": "r8262241",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 455.6
+ },
+ {
+  "id": "r8262242",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 922.7
+ },
+ {
+  "id": "r8262383",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 5047.1
+ },
+ {
+  "id": "r8262390",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 667.6
+ },
+ {
+  "id": "r8262437",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 1000.3
+ },
+ {
+  "id": "r8262438",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 666.8
+ },
+ {
+  "id": "r8262439",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 1359.8
+ },
+ {
+  "id": "r8262440",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 570.2
+ },
+ {
+  "id": "r8262441",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 518.6
+ },
+ {
+  "id": "r8262461",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 688.4
+ },
+ {
+  "id": "r8262472",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 384.4
+ },
+ {
+  "id": "r8262477",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 726.9
+ },
+ {
+  "id": "r8262487",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 975.1
+ },
+ {
+  "id": "r8262488",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 1137.7
+ },
+ {
+  "id": "r8262491",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 4366.6
+ },
+ {
+  "id": "r8266038",
+  "name": null,
+  "height": 12.78,
+  "source": "measured",
+  "area": 33.7,
+  "unit": "4.03",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 44"
+ },
+ {
+  "id": "r8266038",
+  "name": null,
+  "height": 11.62,
+  "source": "measured",
+  "area": 97.5,
+  "unit": "4.04",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 44"
+ },
+ {
+  "id": "r8266038",
+  "name": null,
+  "height": 9.82,
+  "source": "estimated",
+  "area": 1733.9
+ },
+ {
+  "id": "r8928755",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 774.3
+ },
+ {
+  "id": "r8928756",
+  "name": "JW Marriott Hotel Cusco",
+  "height": 5.38,
+  "source": "estimated",
+  "area": 3269.6
+ },
+ {
+  "id": "r8941125",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 343.9
+ },
+ {
+  "id": "r8941126",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 541.3
+ },
+ {
+  "id": "r8941135",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 1106.5
+ },
+ {
+  "id": "r8941136",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 3332.5
+ },
+ {
+  "id": "r8941146",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 550.9
+ },
+ {
+  "id": "r8941191",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 848.8
+ },
+ {
+  "id": "r8941210",
+  "name": null,
+  "height": 7.4,
+  "source": "measured",
+  "area": 33.7,
+  "unit": "9.01",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 54"
+ },
+ {
+  "id": "r8941210",
+  "name": null,
+  "height": 6.8,
+  "source": "measured",
+  "area": 31.3,
+  "unit": "9.02",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 54"
+ },
+ {
+  "id": "r8941210",
+  "name": null,
+  "height": 7.01,
+  "source": "measured",
+  "area": 25.5,
+  "unit": "9.03",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 54"
+ },
+ {
+  "id": "r8941210",
+  "name": null,
+  "height": 6.85,
+  "source": "measured",
+  "area": 25.8,
+  "unit": "9.04",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 55"
+ },
+ {
+  "id": "r8941210",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 1025.8
+ },
+ {
+  "id": "r8941211",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 957.1
+ },
+ {
+  "id": "r8941236",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 587.9
+ },
+ {
+  "id": "r8941237",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 364.8
+ },
+ {
+  "id": "r8941241",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 447.2
+ },
+ {
+  "id": "r8941278",
+  "name": null,
+  "height": 8.23,
+  "source": "estimated",
+  "area": 1584.9
+ },
+ {
+  "id": "r8941279",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 154.4
+ },
+ {
+  "id": "r8941280",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 520.6
+ },
+ {
+  "id": "r8941331",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 257.1
+ },
+ {
+  "id": "r8997489",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 165.1
+ },
+ {
+  "id": "r9027387",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 785.1
+ },
+ {
+  "id": "r9027917",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 879.7
+ },
+ {
+  "id": "r9036435",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 438.5
+ },
+ {
+  "id": "r9036436",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 199.3
+ },
+ {
+  "id": "r9036437",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 177.0
+ },
+ {
+  "id": "r9036510",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 1553.9
+ },
+ {
+  "id": "r9036543",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 497.7
+ },
+ {
+  "id": "r9036556",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 661.9
+ },
+ {
+  "id": "r9043279",
+  "name": "Casa Colonial Marquez",
+  "height": 6.02,
+  "source": "estimated",
+  "area": 2460.4
+ },
+ {
+  "id": "r9045219",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 257.3
+ },
+ {
+  "id": "r9046229",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 147.9
+ },
+ {
+  "id": "r9046268",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 492.1
+ },
+ {
+  "id": "r9046270",
+  "name": null,
+  "height": 10.45,
+  "source": "estimated",
+  "area": 2689.4
+ },
+ {
+  "id": "r9046466",
+  "name": "Casa Garsilazo",
+  "height": 6.97,
+  "source": "estimated",
+  "area": 1198.1
+ },
+ {
+  "id": "r15256128",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 876.9
+ },
+ {
+  "id": "r15671226",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 402.5
+ },
+ {
+  "id": "r17949494",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 2603.6
+ },
+ {
+  "id": "w23799161",
+  "name": "Iglesia de la Compañía de Jesús",
+  "height": 18.5,
+  "source": "estimated",
+  "area": 609.5,
+  "unit": "4.02 nave",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 43"
+ },
+ {
+  "id": "w23799161",
+  "name": "Iglesia de la Compañía de Jesús",
+  "height": 13.3,
+  "source": "estimated",
+  "area": 228.3
+ },
+ {
+  "id": "w23799161",
+  "name": "Iglesia de la Compañía de Jesús",
+  "height": 13.3,
+  "source": "estimated",
+  "area": 108.2
+ },
+ {
+  "id": "w68629618",
+  "name": "San Francisco de Asís",
+  "height": 11.08,
+  "source": "estimated",
+  "area": 1347.9
+ },
+ {
+  "id": "w76344171",
+  "name": "Iglesia de San Cristóbal",
+  "height": 6.33,
+  "source": "estimated",
+  "area": 1162.6
+ },
+ {
+  "id": "w83720006",
+  "name": "Palacio de Justicia",
+  "height": 8.87,
+  "source": "estimated",
+  "area": 2878.6
+ },
+ {
+  "id": "w89907326",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 399.9
+ },
+ {
+  "id": "w90049981",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 884.3
+ },
+ {
+  "id": "w90049983",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 508.7
+ },
+ {
+  "id": "w90049984",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 1785.2
+ },
+ {
+  "id": "w90049986",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 1292.7
+ },
+ {
+  "id": "w90049988",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 242.9
+ },
+ {
+  "id": "w90061596",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 1335.0
+ },
+ {
+  "id": "w90061599",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 1197.7
+ },
+ {
+  "id": "w90061601",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 977.8
+ },
+ {
+  "id": "w90061602",
+  "name": "Jardín Cusqueño",
+  "height": 4.75,
+  "source": "estimated",
+  "area": 594.1
+ },
+ {
+  "id": "w90061606",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 68.9
+ },
+ {
+  "id": "w90061607",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 119.2
+ },
+ {
+  "id": "w90061608",
+  "name": null,
+  "height": 5.86,
+  "source": "estimated",
+  "area": 147.9
+ },
+ {
+  "id": "w90061610",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 817.6
+ },
+ {
+  "id": "w90061612",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 521.8
+ },
+ {
+  "id": "w90064766",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 745.5
+ },
+ {
+  "id": "w90064775",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 755.0
+ },
+ {
+  "id": "w90064783",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 312.3
+ },
+ {
+  "id": "w90196727",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 1307.6
+ },
+ {
+  "id": "w90196733",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 219.4
+ },
+ {
+  "id": "w90196743",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 447.6
+ },
+ {
+  "id": "w90196748",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 648.4
+ },
+ {
+  "id": "w90196757",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 406.6
+ },
+ {
+  "id": "w231871051",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 667.9
+ },
+ {
+  "id": "w255742547",
+  "name": "Hotel Siete Ventanas",
+  "height": 5.07,
+  "source": "estimated",
+  "area": 214.6
+ },
+ {
+  "id": "w270273309",
+  "name": "Inti Killa",
+  "height": 5.7,
+  "source": "estimated",
+  "area": 1236.4
+ },
+ {
+  "id": "w330650498",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 101.1
+ },
+ {
+  "id": "w330650502",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 489.3
+ },
+ {
+  "id": "w371242334",
+  "name": "Convento de San Francisco de Asís",
+  "height": 9.18,
+  "source": "estimated",
+  "area": 983.2
+ },
+ {
+  "id": "w378848850",
+  "name": "El Andariego",
+  "height": 4.43,
+  "source": "estimated",
+  "area": 698.1
+ },
+ {
+  "id": "w446991884",
+  "name": "Iglesia de Santa Teresa",
+  "height": 10.77,
+  "source": "estimated",
+  "area": 541.3
+ },
+ {
+  "id": "w448924553",
+  "name": "Catedral del Cusco",
+  "source": "scan",
+  "area": 89.8
+ },
+ {
+  "id": "w448924553",
+  "name": "Catedral del Cusco",
+  "source": "scan",
+  "area": 99.5
+ },
+ {
+  "id": "w448924553",
+  "name": "Catedral del Cusco",
+  "source": "scan",
+  "area": 16.6
+ },
+ {
+  "id": "w448924553",
+  "name": "Catedral del Cusco",
+  "source": "scan",
+  "area": 3929.3
+ },
+ {
+  "id": "w456300246",
+  "name": "Cuzco Lodge Hotel Boutique",
+  "height": 5.38,
+  "source": "estimated",
+  "area": 284.2
+ },
+ {
+  "id": "w528516951",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 272.3
+ },
+ {
+  "id": "w533606157",
+  "name": "INEI Cusco",
+  "height": 5.7,
+  "source": "estimated",
+  "area": 137.2
+ },
+ {
+  "id": "w554501325",
+  "name": "Templo de la Sagrada Familia",
+  "source": "scan",
+  "area": 17.3
+ },
+ {
+  "id": "w554501325",
+  "name": "Templo de la Sagrada Familia",
+  "source": "scan",
+  "area": 675.5
+ },
+ {
+  "id": "w554501326",
+  "name": "Iglesia de El Triunfo",
+  "source": "scan",
+  "area": 1003.2
+ },
+ {
+  "id": "w554501326",
+  "name": "Iglesia de El Triunfo",
+  "source": "scan",
+  "area": 117.8
+ },
+ {
+  "id": "w584928768",
+  "name": "Municipalidad del Cusco",
+  "height": 8.55,
+  "source": "estimated",
+  "area": 855.2
+ },
+ {
+  "id": "w584928769",
+  "name": "BCP Cusco",
+  "height": 8.23,
+  "source": "estimated",
+  "area": 631.8
+ },
+ {
+  "id": "w584928770",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 573.3
+ },
+ {
+  "id": "w584928772",
+  "name": "Edificio Domingo Guevara Yañez",
+  "height": 9.18,
+  "source": "estimated",
+  "area": 1014.6
+ },
+ {
+  "id": "w584928773",
+  "name": null,
+  "height": 6.95,
+  "source": "measured",
+  "area": 24.2,
+  "unit": "M1.01",
+  "ref": "Calle_Del_Medio.pdf p. 10"
+ },
+ {
+  "id": "w584928773",
+  "name": null,
+  "height": 6.99,
+  "source": "measured",
+  "area": 85.8,
+  "unit": "M1.02",
+  "ref": "Calle_Del_Medio.pdf p. 10"
+ },
+ {
+  "id": "w584928773",
+  "name": null,
+  "height": 6.7,
+  "source": "measured",
+  "area": 263.1,
+  "unit": "M1.03",
+  "ref": "Calle_Del_Medio.pdf p. 10"
+ },
+ {
+  "id": "w584928773",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 130.3
+ },
+ {
+  "id": "w584928774",
+  "name": null,
+  "height": 11.03,
+  "source": "measured",
+  "area": 82.7,
+  "unit": "M2.01a",
+  "ref": "Calle_Del_Medio.pdf p. 12"
+ },
+ {
+  "id": "w584928774",
+  "name": null,
+  "height": 7.71,
+  "source": "measured",
+  "area": 215.7,
+  "unit": "M2.01b",
+  "ref": "Calle_Del_Medio.pdf p. 12"
+ },
+ {
+  "id": "w584928774",
+  "name": null,
+  "height": 7.27,
+  "source": "measured",
+  "area": 51.1,
+  "unit": "M2.02",
+  "ref": "Calle_Del_Medio.pdf p. 12"
+ },
+ {
+  "id": "w584928774",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 718.4
+ },
+ {
+  "id": "w584928775",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 384.9
+ },
+ {
+  "id": "w584928776",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 519.5
+ },
+ {
+  "id": "w584928778",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 243.2
+ },
+ {
+  "id": "w584928779",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 239.1
+ },
+ {
+  "id": "w584928780",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 412.2
+ },
+ {
+  "id": "w584928783",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 138.8
+ },
+ {
+  "id": "w584928784",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 734.7
+ },
+ {
+  "id": "w584928786",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 540.8
+ },
+ {
+  "id": "w584928797",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 669.3
+ },
+ {
+  "id": "w584929947",
+  "name": null,
+  "height": 7.19,
+  "source": "measured",
+  "area": 16.6,
+  "unit": "3.01",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 41"
+ },
+ {
+  "id": "w584929947",
+  "name": null,
+  "height": 7.01,
+  "source": "measured",
+  "area": 11.9,
+  "unit": "3.02",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 41"
+ },
+ {
+  "id": "w584929947",
+  "name": null,
+  "height": 7.73,
+  "source": "measured",
+  "area": 20.4,
+  "unit": "3.03",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 41"
+ },
+ {
+  "id": "w584929947",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 555.3
+ },
+ {
+  "id": "w584929949",
+  "name": null,
+  "height": 8.23,
+  "source": "estimated",
+  "area": 132.5
+ },
+ {
+  "id": "w584929950",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 609.0
+ },
+ {
+  "id": "w584929951",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 406.3
+ },
+ {
+  "id": "w584929952",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 479.9
+ },
+ {
+  "id": "w584929953",
+  "name": null,
+  "height": 7.27,
+  "source": "measured",
+  "area": 97.5,
+  "unit": "M2.02",
+  "ref": "Calle_Del_Medio.pdf p. 12"
+ },
+ {
+  "id": "w584929953",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 91.4
+ },
+ {
+  "id": "w584929954",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 1454.6
+ },
+ {
+  "id": "w584929959",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 651.1
+ },
+ {
+  "id": "w584930038",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 74.6
+ },
+ {
+  "id": "w584930039",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 167.4
+ },
+ {
+  "id": "w584930040",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 442.1
+ },
+ {
+  "id": "w584930041",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 146.2
+ },
+ {
+  "id": "w584930042",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 528.7
+ },
+ {
+  "id": "w584930496",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 323.8
+ },
+ {
+  "id": "w584930498",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 237.6
+ },
+ {
+  "id": "w584930499",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 600.6
+ },
+ {
+  "id": "w584930500",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 618.9
+ },
+ {
+  "id": "w584930503",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 671.3
+ },
+ {
+  "id": "w584930504",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 404.4
+ },
+ {
+  "id": "w584930505",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 471.9
+ },
+ {
+  "id": "w584931660",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 353.0
+ },
+ {
+  "id": "w584931661",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 131.3
+ },
+ {
+  "id": "w584931662",
+  "name": null,
+  "height": 5.22,
+  "source": "estimated",
+  "area": 235.7
+ },
+ {
+  "id": "w584931663",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 370.5
+ },
+ {
+  "id": "w584931664",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 658.7
+ },
+ {
+  "id": "w584931665",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 321.5
+ },
+ {
+  "id": "w584931666",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 587.5
+ },
+ {
+  "id": "w584931667",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 524.7
+ },
+ {
+  "id": "w584931670",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 103.3
+ },
+ {
+  "id": "w584931671",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 114.7
+ },
+ {
+  "id": "w584931672",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 486.3
+ },
+ {
+  "id": "w584931675",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 168.9
+ },
+ {
+  "id": "w584931676",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 126.2
+ },
+ {
+  "id": "w584931678",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 930.5
+ },
+ {
+  "id": "w584931679",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 290.2
+ },
+ {
+  "id": "w584931680",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 824.5
+ },
+ {
+  "id": "w584931681",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 679.4
+ },
+ {
+  "id": "w584931682",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 1194.4
+ },
+ {
+  "id": "w584931683",
+  "name": null,
+  "height": 9.82,
+  "source": "estimated",
+  "area": 177.8
+ },
+ {
+  "id": "w584934208",
+  "name": null,
+  "height": 6.95,
+  "source": "measured",
+  "area": 10.8,
+  "unit": "M1.01",
+  "ref": "Calle_Del_Medio.pdf p. 10"
+ },
+ {
+  "id": "w584934208",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 36.8
+ },
+ {
+  "id": "w584934209",
+  "name": null,
+  "height": 6.28,
+  "source": "measured",
+  "area": 15.7,
+  "unit": "5.03",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 46"
+ },
+ {
+  "id": "w584934212",
+  "name": null,
+  "height": 10.45,
+  "source": "estimated",
+  "area": 463.7
+ },
+ {
+  "id": "w584934213",
+  "name": "Paddy's Irish Pub",
+  "height": 6.65,
+  "source": "estimated",
+  "area": 73.9
+ },
+ {
+  "id": "w584934216",
+  "name": null,
+  "height": 8.4,
+  "source": "measured",
+  "area": 16.3,
+  "unit": "2.02",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 40"
+ },
+ {
+  "id": "w584934216",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 172.8
+ },
+ {
+  "id": "w584934217",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 64.0
+ },
+ {
+  "id": "w584934218",
+  "name": null,
+  "height": 9.82,
+  "source": "estimated",
+  "area": 291.5
+ },
+ {
+  "id": "w584934220",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 95.5
+ },
+ {
+  "id": "w584934221",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 88.9
+ },
+ {
+  "id": "w584934222",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 142.6
+ },
+ {
+  "id": "w584934223",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 962.5
+ },
+ {
+  "id": "w584934224",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 155.2
+ },
+ {
+  "id": "w584934225",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 413.3
+ },
+ {
+  "id": "w584934226",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 488.3
+ },
+ {
+  "id": "w584934227",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 549.5
+ },
+ {
+  "id": "w584934228",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 397.1
+ },
+ {
+  "id": "w584934229",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 594.9
+ },
+ {
+  "id": "w584934233",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 1150.5
+ },
+ {
+  "id": "w584934234",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 132.0
+ },
+ {
+  "id": "w584934237",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 131.0
+ },
+ {
+  "id": "w584934238",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 487.1
+ },
+ {
+  "id": "w584936244",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 165.5
+ },
+ {
+  "id": "w584936245",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 150.0
+ },
+ {
+  "id": "w584936246",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 678.3
+ },
+ {
+  "id": "w584936247",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 71.5
+ },
+ {
+  "id": "w584936248",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 124.8
+ },
+ {
+  "id": "w584936249",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 445.5
+ },
+ {
+  "id": "w584936250",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 238.6
+ },
+ {
+  "id": "w584936251",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 449.7
+ },
+ {
+  "id": "w584936252",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 107.3
+ },
+ {
+  "id": "w584936253",
+  "name": "& Jill's by Jack's",
+  "height": 6.33,
+  "source": "estimated",
+  "area": 209.2
+ },
+ {
+  "id": "w584936254",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 392.0
+ },
+ {
+  "id": "w584936255",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 484.3
+ },
+ {
+  "id": "w584936256",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 459.2
+ },
+ {
+  "id": "w584936258",
+  "name": null,
+  "height": 3.64,
+  "source": "estimated",
+  "area": 137.0
+ },
+ {
+  "id": "w584936261",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 134.3
+ },
+ {
+  "id": "w584936264",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 53.7
+ },
+ {
+  "id": "w584936265",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 163.2
+ },
+ {
+  "id": "w584936266",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 147.4
+ },
+ {
+  "id": "w584936267",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 186.4
+ },
+ {
+  "id": "w584936268",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 79.6
+ },
+ {
+  "id": "w584936269",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 130.2
+ },
+ {
+  "id": "w584936270",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 230.9
+ },
+ {
+  "id": "w584936271",
+  "name": "Capilla San Antonio Abad",
+  "height": 7.92,
+  "source": "estimated",
+  "area": 444.5
+ },
+ {
+  "id": "w584938268",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 210.3
+ },
+ {
+  "id": "w584938269",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 66.3
+ },
+ {
+  "id": "w584938271",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 106.6
+ },
+ {
+  "id": "w584938272",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 46.8
+ },
+ {
+  "id": "w584938274",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 306.2
+ },
+ {
+  "id": "w584938275",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 251.9
+ },
+ {
+  "id": "w584938277",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 176.4
+ },
+ {
+  "id": "w584938278",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 38.7
+ },
+ {
+  "id": "w584938280",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 107.0
+ },
+ {
+  "id": "w584938281",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 376.3
+ },
+ {
+  "id": "w584938283",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 56.7
+ },
+ {
+  "id": "w584938284",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 81.2
+ },
+ {
+  "id": "w584938286",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 180.9
+ },
+ {
+  "id": "w584938287",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 104.6
+ },
+ {
+  "id": "w584938290",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 166.4
+ },
+ {
+  "id": "w584960110",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 304.1
+ },
+ {
+  "id": "w584960111",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 56.5
+ },
+ {
+  "id": "w584960112",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 282.1
+ },
+ {
+  "id": "w584960113",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 129.7
+ },
+ {
+  "id": "w584960114",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 92.1
+ },
+ {
+  "id": "w584960115",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 85.9
+ },
+ {
+  "id": "w584960116",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 92.5
+ },
+ {
+  "id": "w584960117",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 208.3
+ },
+ {
+  "id": "w584960118",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 77.7
+ },
+ {
+  "id": "w584960119",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 68.6
+ },
+ {
+  "id": "w584960120",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 127.2
+ },
+ {
+  "id": "w584960121",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 25.0
+ },
+ {
+  "id": "w584960122",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 134.2
+ },
+ {
+  "id": "w584960123",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 108.9
+ },
+ {
+  "id": "w584960124",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 131.9
+ },
+ {
+  "id": "w584960125",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 25.3
+ },
+ {
+  "id": "w584960126",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 31.3
+ },
+ {
+  "id": "w584960127",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 301.4
+ },
+ {
+  "id": "w584960128",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 63.0
+ },
+ {
+  "id": "w584960129",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 9.2
+ },
+ {
+  "id": "w584960130",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 76.8
+ },
+ {
+  "id": "w584960131",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 418.1
+ },
+ {
+  "id": "w584960132",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 42.6
+ },
+ {
+  "id": "w584960133",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 283.3
+ },
+ {
+  "id": "w584960134",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 50.3
+ },
+ {
+  "id": "w584960135",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 117.9
+ },
+ {
+  "id": "w584960144",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 78.9
+ },
+ {
+  "id": "w584962246",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 221.5
+ },
+ {
+  "id": "w584962247",
+  "name": "Hotel Suenos del Inka",
+  "height": 5.07,
+  "source": "estimated",
+  "area": 474.8
+ },
+ {
+  "id": "w584962248",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 74.6
+ },
+ {
+  "id": "w584962249",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 100.5
+ },
+ {
+  "id": "w584962250",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 91.4
+ },
+ {
+  "id": "w584962251",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 33.5
+ },
+ {
+  "id": "w584962252",
+  "name": null,
+  "height": 3.96,
+  "source": "estimated",
+  "area": 34.6
+ },
+ {
+  "id": "w584962255",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 154.3
+ },
+ {
+  "id": "w584962257",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 114.0
+ },
+ {
+  "id": "w584962258",
+  "name": null,
+  "height": 5.86,
+  "source": "estimated",
+  "area": 19.8
+ },
+ {
+  "id": "w584962259",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 201.2
+ },
+ {
+  "id": "w584962261",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 165.7
+ },
+ {
+  "id": "w584962266",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 342.1
+ },
+ {
+  "id": "w584962267",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 503.9
+ },
+ {
+  "id": "w584962998",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 180.7
+ },
+ {
+  "id": "w584962999",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 88.1
+ },
+ {
+  "id": "w584963000",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 157.6
+ },
+ {
+  "id": "w584963001",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 152.0
+ },
+ {
+  "id": "w584963003",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 208.0
+ },
+ {
+  "id": "w584963007",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 233.2
+ },
+ {
+  "id": "w584963010",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 119.2
+ },
+ {
+  "id": "w584973560",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 571.2
+ },
+ {
+  "id": "w584973562",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 634.5
+ },
+ {
+  "id": "w584973563",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 685.8
+ },
+ {
+  "id": "w584973569",
+  "name": null,
+  "height": 5.86,
+  "source": "estimated",
+  "area": 112.1
+ },
+ {
+  "id": "w584973570",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 137.9
+ },
+ {
+  "id": "w584973571",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 304.3
+ },
+ {
+  "id": "w584983110",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 578.7
+ },
+ {
+  "id": "w584983114",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 223.9
+ },
+ {
+  "id": "w584983115",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 278.1
+ },
+ {
+  "id": "w584983118",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 396.4
+ },
+ {
+  "id": "w584983119",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 154.6
+ },
+ {
+  "id": "w584983120",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 163.4
+ },
+ {
+  "id": "w584983121",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 223.5
+ },
+ {
+  "id": "w584983122",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 63.9
+ },
+ {
+  "id": "w584983123",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 53.0
+ },
+ {
+  "id": "w584983124",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 216.1
+ },
+ {
+  "id": "w584983125",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 224.1
+ },
+ {
+  "id": "w584984487",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 339.1
+ },
+ {
+  "id": "w584984488",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 307.0
+ },
+ {
+  "id": "w584984489",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 530.5
+ },
+ {
+  "id": "w584984490",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 356.8
+ },
+ {
+  "id": "w584984491",
+  "name": null,
+  "height": 8.23,
+  "source": "estimated",
+  "area": 329.4
+ },
+ {
+  "id": "w584984492",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 537.1
+ },
+ {
+  "id": "w584984494",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 446.3
+ },
+ {
+  "id": "w584984495",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 566.5
+ },
+ {
+  "id": "w584984499",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 569.2
+ },
+ {
+  "id": "w584984500",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 71.9
+ },
+ {
+  "id": "w584985908",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 114.0
+ },
+ {
+  "id": "w584985909",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 136.0
+ },
+ {
+  "id": "w584985910",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 97.5
+ },
+ {
+  "id": "w584985911",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 143.3
+ },
+ {
+  "id": "w584985912",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 289.2
+ },
+ {
+  "id": "w584985913",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 219.0
+ },
+ {
+  "id": "w584985915",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 90.2
+ },
+ {
+  "id": "w584985916",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 133.0
+ },
+ {
+  "id": "w584985917",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 78.3
+ },
+ {
+  "id": "w584985918",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 138.9
+ },
+ {
+  "id": "w584985919",
+  "name": null,
+  "height": 5.22,
+  "source": "estimated",
+  "area": 126.2
+ },
+ {
+  "id": "w584985920",
+  "name": "Motto by Hilton Cusco",
+  "height": 5.38,
+  "source": "estimated",
+  "area": 616.0
+ },
+ {
+  "id": "w584985921",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 1283.8
+ },
+ {
+  "id": "w584985922",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 103.9
+ },
+ {
+  "id": "w584985923",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 838.8
+ },
+ {
+  "id": "w584985927",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 705.1
+ },
+ {
+  "id": "w584985928",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 578.6
+ },
+ {
+  "id": "w584985931",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 211.3
+ },
+ {
+  "id": "w584985933",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 255.6
+ },
+ {
+  "id": "w584985934",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 941.7
+ },
+ {
+  "id": "w584985936",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 461.4
+ },
+ {
+  "id": "w584985940",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 1656.2
+ },
+ {
+  "id": "w584985947",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 312.6
+ },
+ {
+  "id": "w584985948",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 452.6
+ },
+ {
+  "id": "w584985950",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 107.2
+ },
+ {
+  "id": "w584985952",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 162.7
+ },
+ {
+  "id": "w584985954",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 416.9
+ },
+ {
+  "id": "w584985958",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 290.9
+ },
+ {
+  "id": "w584985959",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 81.7
+ },
+ {
+  "id": "w584985961",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 72.6
+ },
+ {
+  "id": "w584985964",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 68.1
+ },
+ {
+  "id": "w584985965",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 134.0
+ },
+ {
+  "id": "w584985966",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 83.5
+ },
+ {
+  "id": "w584985967",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 65.6
+ },
+ {
+  "id": "w584985968",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 198.7
+ },
+ {
+  "id": "w584985969",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 41.3
+ },
+ {
+  "id": "w584985970",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 232.8
+ },
+ {
+  "id": "w584985971",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 122.6
+ },
+ {
+  "id": "w584987422",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 146.6
+ },
+ {
+  "id": "w584987423",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 311.0
+ },
+ {
+  "id": "w584987424",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 371.2
+ },
+ {
+  "id": "w584987439",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 173.9
+ },
+ {
+  "id": "w584987445",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 60.5
+ },
+ {
+  "id": "w584988924",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 108.7
+ },
+ {
+  "id": "w584988925",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 882.5
+ },
+ {
+  "id": "w584988926",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 385.7
+ },
+ {
+  "id": "w584989350",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 20.1
+ },
+ {
+  "id": "w584989351",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 27.8
+ },
+ {
+  "id": "w584989357",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 119.9
+ },
+ {
+  "id": "w584989358",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 38.0
+ },
+ {
+  "id": "w584989359",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 77.3
+ },
+ {
+  "id": "w584989360",
+  "name": null,
+  "height": 4.59,
+  "source": "estimated",
+  "area": 109.1
+ },
+ {
+  "id": "w584989588",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 831.6
+ },
+ {
+  "id": "w584989589",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 285.1
+ },
+ {
+  "id": "w584989590",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 408.9
+ },
+ {
+  "id": "w584989601",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 332.6
+ },
+ {
+  "id": "w584989602",
+  "name": "Milhouse Hostel Cusco",
+  "height": 4.12,
+  "source": "estimated",
+  "area": 397.3
+ },
+ {
+  "id": "w584989603",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 67.6
+ },
+ {
+  "id": "w584989604",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 84.0
+ },
+ {
+  "id": "w584989605",
+  "name": null,
+  "height": 8.23,
+  "source": "estimated",
+  "area": 82.8
+ },
+ {
+  "id": "w584989606",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 270.1
+ },
+ {
+  "id": "w584989607",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 78.4
+ },
+ {
+  "id": "w584989769",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 1539.4
+ },
+ {
+  "id": "w643965181",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 989.3
+ },
+ {
+  "id": "w643965185",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 111.2
+ },
+ {
+  "id": "w643965187",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 517.2
+ },
+ {
+  "id": "w643965188",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 114.4
+ },
+ {
+  "id": "w643965189",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 129.8
+ },
+ {
+  "id": "w643966530",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 679.3
+ },
+ {
+  "id": "w644557752",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 204.9
+ },
+ {
+  "id": "w644557754",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 83.6
+ },
+ {
+  "id": "w644557756",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 173.2
+ },
+ {
+  "id": "w644557758",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 70.7
+ },
+ {
+  "id": "w644557760",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 203.2
+ },
+ {
+  "id": "w644557762",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 567.5
+ },
+ {
+  "id": "w644557765",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 250.5
+ },
+ {
+  "id": "w644558891",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 273.3
+ },
+ {
+  "id": "w644558893",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 287.8
+ },
+ {
+  "id": "w644558902",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 73.4
+ },
+ {
+  "id": "w644561215",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 68.7
+ },
+ {
+  "id": "w644561216",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 136.8
+ },
+ {
+  "id": "w644561217",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 92.9
+ },
+ {
+  "id": "w644561218",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 187.9
+ },
+ {
+  "id": "w644561219",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 131.7
+ },
+ {
+  "id": "w644561220",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 128.6
+ },
+ {
+  "id": "w644561221",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 428.8
+ },
+ {
+  "id": "w644561225",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 319.4
+ },
+ {
+  "id": "w644561226",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 380.5
+ },
+ {
+  "id": "w644561227",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 142.1
+ },
+ {
+  "id": "w644561228",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 116.0
+ },
+ {
+  "id": "w644561229",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 147.3
+ },
+ {
+  "id": "w644561230",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 315.4
+ },
+ {
+  "id": "w644561231",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 162.9
+ },
+ {
+  "id": "w644562995",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 80.9
+ },
+ {
+  "id": "w644562996",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 83.3
+ },
+ {
+  "id": "w644562997",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 136.1
+ },
+ {
+  "id": "w644562998",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 111.1
+ },
+ {
+  "id": "w644562999",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 89.1
+ },
+ {
+  "id": "w644563000",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 124.2
+ },
+ {
+  "id": "w644563001",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 167.5
+ },
+ {
+  "id": "w644563003",
+  "name": null,
+  "height": 8.23,
+  "source": "estimated",
+  "area": 145.3
+ },
+ {
+  "id": "w644563004",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 141.4
+ },
+ {
+  "id": "w644564365",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 231.6
+ },
+ {
+  "id": "w644564367",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 255.4
+ },
+ {
+  "id": "w644564368",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 116.7
+ },
+ {
+  "id": "w644564369",
+  "name": "Florencia y Fortunata",
+  "height": 4.43,
+  "source": "estimated",
+  "area": 142.2
+ },
+ {
+  "id": "w644564370",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 87.0
+ },
+ {
+  "id": "w644564371",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 93.2
+ },
+ {
+  "id": "w644564372",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 46.7
+ },
+ {
+  "id": "w644564373",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 59.6
+ },
+ {
+  "id": "w644564495",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 216.5
+ },
+ {
+  "id": "w644564496",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 75.8
+ },
+ {
+  "id": "w644564497",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 28.3
+ },
+ {
+  "id": "w644564498",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 150.8
+ },
+ {
+  "id": "w644564499",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 69.3
+ },
+ {
+  "id": "w644564500",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 40.0
+ },
+ {
+  "id": "w644566128",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 359.0
+ },
+ {
+  "id": "w644566132",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 124.0
+ },
+ {
+  "id": "w644566133",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 107.9
+ },
+ {
+  "id": "w644568028",
+  "name": null,
+  "height": 4.59,
+  "source": "estimated",
+  "area": 64.0
+ },
+ {
+  "id": "w644568029",
+  "name": null,
+  "height": 6.71,
+  "source": "measured",
+  "area": 8.5,
+  "unit": "8.01",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 52"
+ },
+ {
+  "id": "w644568029",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 126.8
+ },
+ {
+  "id": "w644568030",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 87.3
+ },
+ {
+  "id": "w644568031",
+  "name": "Turi Wasi House Boutique",
+  "height": 4.75,
+  "source": "estimated",
+  "area": 64.3
+ },
+ {
+  "id": "w644568032",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 78.5
+ },
+ {
+  "id": "w644568033",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 53.8
+ },
+ {
+  "id": "w644568038",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 227.7
+ },
+ {
+  "id": "w644568041",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 70.2
+ },
+ {
+  "id": "w644568042",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 135.9
+ },
+ {
+  "id": "w644568043",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 211.1
+ },
+ {
+  "id": "w644568044",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 184.3
+ },
+ {
+  "id": "w644568045",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 350.8
+ },
+ {
+  "id": "w644568046",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 136.8
+ },
+ {
+  "id": "w644568047",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 47.8
+ },
+ {
+  "id": "w644568048",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 30.3
+ },
+ {
+  "id": "w644568049",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 120.7
+ },
+ {
+  "id": "w644568050",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 42.7
+ },
+ {
+  "id": "w644571550",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 76.7
+ },
+ {
+  "id": "w644571551",
+  "name": null,
+  "height": 9.5,
+  "source": "estimated",
+  "area": 118.5
+ },
+ {
+  "id": "w644571552",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 186.4
+ },
+ {
+  "id": "w644571555",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 88.1
+ },
+ {
+  "id": "w644571556",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 84.7
+ },
+ {
+  "id": "w644571557",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 74.7
+ },
+ {
+  "id": "w644571558",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 15.8
+ },
+ {
+  "id": "w644571559",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 67.1
+ },
+ {
+  "id": "w644571560",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 150.8
+ },
+ {
+  "id": "w644571561",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 68.0
+ },
+ {
+  "id": "w644571562",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 101.9
+ },
+ {
+  "id": "w644571563",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 72.2
+ },
+ {
+  "id": "w644571566",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 331.6
+ },
+ {
+  "id": "w644571567",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 37.8
+ },
+ {
+  "id": "w644571568",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 70.5
+ },
+ {
+  "id": "w644571569",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 64.3
+ },
+ {
+  "id": "w644571570",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 287.8
+ },
+ {
+  "id": "w644571571",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 1114.0
+ },
+ {
+  "id": "w644571852",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 316.4
+ },
+ {
+  "id": "w644571857",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 321.1
+ },
+ {
+  "id": "w644571861",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 58.2
+ },
+ {
+  "id": "w644573894",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 37.2
+ },
+ {
+  "id": "w644573897",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 69.1
+ },
+ {
+  "id": "w644573898",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 146.9
+ },
+ {
+  "id": "w644573903",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 56.5
+ },
+ {
+  "id": "w644573916",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 115.8
+ },
+ {
+  "id": "w644573917",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 79.2
+ },
+ {
+  "id": "w644573918",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 299.5
+ },
+ {
+  "id": "w644580558",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 49.5
+ },
+ {
+  "id": "w644580559",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 52.3
+ },
+ {
+  "id": "w644580560",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 95.0
+ },
+ {
+  "id": "w644580561",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 105.8
+ },
+ {
+  "id": "w644580562",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 81.6
+ },
+ {
+  "id": "w644580563",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 39.2
+ },
+ {
+  "id": "w644580564",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 64.7
+ },
+ {
+  "id": "w644580565",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 68.2
+ },
+ {
+  "id": "w644580566",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 102.6
+ },
+ {
+  "id": "w644580567",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 103.9
+ },
+ {
+  "id": "w644580568",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 105.5
+ },
+ {
+  "id": "w644580569",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 226.8
+ },
+ {
+  "id": "w644580570",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 121.4
+ },
+ {
+  "id": "w644580571",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 119.8
+ },
+ {
+  "id": "w644580572",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 121.1
+ },
+ {
+  "id": "w644580573",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 454.6
+ },
+ {
+  "id": "w644580574",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 1025.2
+ },
+ {
+  "id": "w644580575",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 189.9
+ },
+ {
+  "id": "w644580576",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 89.4
+ },
+ {
+  "id": "w644580577",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 229.9
+ },
+ {
+  "id": "w644580578",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 83.6
+ },
+ {
+  "id": "w644580579",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 67.0
+ },
+ {
+  "id": "w644580580",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 36.1
+ },
+ {
+  "id": "w644580581",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 149.0
+ },
+ {
+  "id": "w644580582",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 122.7
+ },
+ {
+  "id": "w644582017",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 72.7
+ },
+ {
+  "id": "w644582018",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 55.4
+ },
+ {
+  "id": "w644582606",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 119.1
+ },
+ {
+  "id": "w644583730",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 110.4
+ },
+ {
+  "id": "w644583732",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 80.1
+ },
+ {
+  "id": "w644583734",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 48.1
+ },
+ {
+  "id": "w644583735",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 88.1
+ },
+ {
+  "id": "w644583737",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 72.9
+ },
+ {
+  "id": "w644583738",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 74.4
+ },
+ {
+  "id": "w646589158",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 337.3
+ },
+ {
+  "id": "w646589159",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 59.7
+ },
+ {
+  "id": "w646589160",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 568.4
+ },
+ {
+  "id": "w646589161",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 346.1
+ },
+ {
+  "id": "w646589162",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 61.4
+ },
+ {
+  "id": "w646589163",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 223.4
+ },
+ {
+  "id": "w646589164",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 155.4
+ },
+ {
+  "id": "w646589165",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 84.9
+ },
+ {
+  "id": "w646589166",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 122.0
+ },
+ {
+  "id": "w646590928",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 975.9
+ },
+ {
+  "id": "w646590929",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 491.4
+ },
+ {
+  "id": "w646590930",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 696.9
+ },
+ {
+  "id": "w646590931",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 416.0
+ },
+ {
+  "id": "w646590932",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 295.6
+ },
+ {
+  "id": "w646596116",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 42.5
+ },
+ {
+  "id": "w646596117",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 76.3
+ },
+ {
+  "id": "w646596118",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 24.8
+ },
+ {
+  "id": "w646596119",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 19.6
+ },
+ {
+  "id": "w646596120",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 29.4
+ },
+ {
+  "id": "w646596121",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 67.4
+ },
+ {
+  "id": "w646596122",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 89.6
+ },
+ {
+  "id": "w646596123",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 154.9
+ },
+ {
+  "id": "w647008496",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 79.2
+ },
+ {
+  "id": "w647008497",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 119.1
+ },
+ {
+  "id": "w647008499",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 218.5
+ },
+ {
+  "id": "w647008502",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 99.2
+ },
+ {
+  "id": "w647008504",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 304.8
+ },
+ {
+  "id": "w647008507",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 51.2
+ },
+ {
+  "id": "w647008508",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 102.1
+ },
+ {
+  "id": "w647008517",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 68.2
+ },
+ {
+  "id": "w647009643",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 86.9
+ },
+ {
+  "id": "w647009644",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 128.3
+ },
+ {
+  "id": "w647009645",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 133.4
+ },
+ {
+  "id": "w647009650",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 110.3
+ },
+ {
+  "id": "w647009652",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 329.9
+ },
+ {
+  "id": "w647009653",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 192.8
+ },
+ {
+  "id": "w647020659",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 256.0
+ },
+ {
+  "id": "w647020660",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 106.1
+ },
+ {
+  "id": "w647020662",
+  "name": null,
+  "height": 8.55,
+  "source": "estimated",
+  "area": 910.7
+ },
+ {
+  "id": "w647020666",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 140.3
+ },
+ {
+  "id": "w647020671",
+  "name": null,
+  "height": 8.23,
+  "source": "estimated",
+  "area": 453.6
+ },
+ {
+  "id": "w647031419",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 51.1
+ },
+ {
+  "id": "w647031422",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 22.4
+ },
+ {
+  "id": "w647031425",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 93.2
+ },
+ {
+  "id": "w647031426",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 114.4
+ },
+ {
+  "id": "w647031427",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 29.0
+ },
+ {
+  "id": "w647031428",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 52.8
+ },
+ {
+  "id": "w647031429",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 73.0
+ },
+ {
+  "id": "w647031430",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 54.5
+ },
+ {
+  "id": "w647031431",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 78.8
+ },
+ {
+  "id": "w647031433",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 316.9
+ },
+ {
+  "id": "w647037979",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 219.2
+ },
+ {
+  "id": "w647037980",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 150.4
+ },
+ {
+  "id": "w647037981",
+  "name": null,
+  "height": 4.27,
+  "source": "estimated",
+  "area": 128.6
+ },
+ {
+  "id": "w647037982",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 185.3
+ },
+ {
+  "id": "w647037983",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 98.2
+ },
+ {
+  "id": "w647037984",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 131.4
+ },
+ {
+  "id": "w647037985",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 62.0
+ },
+ {
+  "id": "w647037986",
+  "name": null,
+  "height": 5.54,
+  "source": "estimated",
+  "area": 47.1
+ },
+ {
+  "id": "w647037987",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 87.7
+ },
+ {
+  "id": "w647037988",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 158.5
+ },
+ {
+  "id": "w647037989",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 130.4
+ },
+ {
+  "id": "w647037990",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 61.5
+ },
+ {
+  "id": "w647037991",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 114.4
+ },
+ {
+  "id": "w647037992",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 302.2
+ },
+ {
+  "id": "w647037993",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 113.1
+ },
+ {
+  "id": "w647037994",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 183.0
+ },
+ {
+  "id": "w647037995",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 64.5
+ },
+ {
+  "id": "w647037996",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 70.8
+ },
+ {
+  "id": "w647037997",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647037998",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647037999",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647038000",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 70.8
+ },
+ {
+  "id": "w647038001",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647038002",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 71.0
+ },
+ {
+  "id": "w647038003",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647038004",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647038005",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 293.0
+ },
+ {
+  "id": "w647038006",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 209.8
+ },
+ {
+  "id": "w647038007",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 36.5
+ },
+ {
+  "id": "w647038008",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 80.8
+ },
+ {
+  "id": "w647038009",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 74.6
+ },
+ {
+  "id": "w647038010",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 105.9
+ },
+ {
+  "id": "w647038011",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 207.6
+ },
+ {
+  "id": "w647038013",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 111.7
+ },
+ {
+  "id": "w647038014",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 333.7
+ },
+ {
+  "id": "w647038015",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 92.4
+ },
+ {
+  "id": "w647038016",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 16.9
+ },
+ {
+  "id": "w647038017",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 134.2
+ },
+ {
+  "id": "w647038018",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 63.6
+ },
+ {
+  "id": "w647038019",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 73.3
+ },
+ {
+  "id": "w647038020",
+  "name": null,
+  "height": 5.22,
+  "source": "estimated",
+  "area": 35.1
+ },
+ {
+  "id": "w647038021",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 59.6
+ },
+ {
+  "id": "w647038022",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 25.5
+ },
+ {
+  "id": "w647038027",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 55.7
+ },
+ {
+  "id": "w647038028",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 299.6
+ },
+ {
+  "id": "w647038029",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 68.1
+ },
+ {
+  "id": "w647038030",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 56.1
+ },
+ {
+  "id": "w647038031",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 35.4
+ },
+ {
+  "id": "w647038032",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 159.2
+ },
+ {
+  "id": "w647038033",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 255.4
+ },
+ {
+  "id": "w647038034",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 34.0
+ },
+ {
+  "id": "w647038035",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 149.8
+ },
+ {
+  "id": "w647038036",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 27.6
+ },
+ {
+  "id": "w647038039",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 33.8
+ },
+ {
+  "id": "w647040961",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 54.0
+ },
+ {
+  "id": "w647040970",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 52.2
+ },
+ {
+  "id": "w647040971",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 13.6
+ },
+ {
+  "id": "w647040975",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 125.2
+ },
+ {
+  "id": "w647040976",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 60.0
+ },
+ {
+  "id": "w647040977",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 38.8
+ },
+ {
+  "id": "w647056828",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 63.6
+ },
+ {
+  "id": "w647056829",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 97.0
+ },
+ {
+  "id": "w647058156",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 53.0
+ },
+ {
+  "id": "w647058157",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 128.5
+ },
+ {
+  "id": "w647058161",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 498.0
+ },
+ {
+  "id": "w647058162",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 105.2
+ },
+ {
+  "id": "w647058163",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 508.4
+ },
+ {
+  "id": "w647058164",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 374.5
+ },
+ {
+  "id": "w647058165",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 146.1
+ },
+ {
+  "id": "w647058166",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 31.7
+ },
+ {
+  "id": "w647058167",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 31.7
+ },
+ {
+  "id": "w647058168",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 31.7
+ },
+ {
+  "id": "w647058169",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 31.6
+ },
+ {
+  "id": "w647058170",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 144.7
+ },
+ {
+  "id": "w647058171",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 119.3
+ },
+ {
+  "id": "w647058172",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 245.3
+ },
+ {
+  "id": "w647058173",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 281.6
+ },
+ {
+  "id": "w647058174",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 46.3
+ },
+ {
+  "id": "w647058176",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 66.2
+ },
+ {
+  "id": "w647058177",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 128.0
+ },
+ {
+  "id": "w647058178",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 164.2
+ },
+ {
+  "id": "w647078200",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 221.5
+ },
+ {
+  "id": "w647078201",
+  "name": null,
+  "height": 9.5,
+  "source": "estimated",
+  "area": 76.1
+ },
+ {
+  "id": "w647078202",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 80.3
+ },
+ {
+  "id": "w647078203",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 482.8
+ },
+ {
+  "id": "w647078204",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 190.9
+ },
+ {
+  "id": "w647078205",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 456.4
+ },
+ {
+  "id": "w647078214",
+  "name": null,
+  "height": 9.5,
+  "source": "estimated",
+  "area": 704.3
+ },
+ {
+  "id": "w647078215",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 480.5
+ },
+ {
+  "id": "w647078216",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 125.0
+ },
+ {
+  "id": "w647078217",
+  "name": null,
+  "height": 8.87,
+  "source": "estimated",
+  "area": 742.7
+ },
+ {
+  "id": "w647078218",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 276.0
+ },
+ {
+  "id": "w647078219",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 413.4
+ },
+ {
+  "id": "w647078225",
+  "name": null,
+  "height": 7.44,
+  "source": "estimated",
+  "area": 100.2
+ },
+ {
+  "id": "w647078226",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 221.6
+ },
+ {
+  "id": "w647078227",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 50.7
+ },
+ {
+  "id": "w647078230",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 1010.0
+ },
+ {
+  "id": "w647523583",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 115.9
+ },
+ {
+  "id": "w647523589",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 352.7
+ },
+ {
+  "id": "w647523590",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 117.0
+ },
+ {
+  "id": "w647523591",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 70.9
+ },
+ {
+  "id": "w647523592",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 147.4
+ },
+ {
+  "id": "w647523593",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 97.2
+ },
+ {
+  "id": "w647523594",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 76.1
+ },
+ {
+  "id": "w647523596",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 60.0
+ },
+ {
+  "id": "w647523597",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 151.4
+ },
+ {
+  "id": "w647530622",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 53.3
+ },
+ {
+  "id": "w647530623",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 54.1
+ },
+ {
+  "id": "w647530624",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 33.0
+ },
+ {
+  "id": "w647530630",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 335.4
+ },
+ {
+  "id": "w647530631",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 56.2
+ },
+ {
+  "id": "w647530636",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 80.8
+ },
+ {
+  "id": "w647531096",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 239.7
+ },
+ {
+  "id": "w647532507",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 140.4
+ },
+ {
+  "id": "w647532508",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 1101.3
+ },
+ {
+  "id": "w647532811",
+  "name": "Direccion regional de educacion - cusco",
+  "height": 6.97,
+  "source": "estimated",
+  "area": 460.4
+ },
+ {
+  "id": "w647532812",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 247.2
+ },
+ {
+  "id": "w647532813",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 252.1
+ },
+ {
+  "id": "w647532814",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 45.5
+ },
+ {
+  "id": "w647532817",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 109.2
+ },
+ {
+  "id": "w647532818",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 230.1
+ },
+ {
+  "id": "w647532820",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 235.3
+ },
+ {
+  "id": "w647532822",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 173.6
+ },
+ {
+  "id": "w647532823",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 145.6
+ },
+ {
+  "id": "w647532824",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 66.9
+ },
+ {
+  "id": "w647532979",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 210.1
+ },
+ {
+  "id": "w647532980",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 300.4
+ },
+ {
+  "id": "w647532981",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 121.3
+ },
+ {
+  "id": "w647532983",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 79.3
+ },
+ {
+  "id": "w647532984",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 189.2
+ },
+ {
+  "id": "w647532985",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 563.3
+ },
+ {
+  "id": "w647532987",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 61.9
+ },
+ {
+  "id": "w647532991",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 246.5
+ },
+ {
+  "id": "w648292957",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 360.9
+ },
+ {
+  "id": "w648292958",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 105.6
+ },
+ {
+  "id": "w648292960",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 157.9
+ },
+ {
+  "id": "w648292961",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 34.3
+ },
+ {
+  "id": "w648292962",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 97.8
+ },
+ {
+  "id": "w648292963",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 140.8
+ },
+ {
+  "id": "w648292964",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 94.6
+ },
+ {
+  "id": "w648297861",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 102.2
+ },
+ {
+  "id": "w648297862",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 86.9
+ },
+ {
+  "id": "w648297863",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 291.6
+ },
+ {
+  "id": "w648580328",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 159.2
+ },
+ {
+  "id": "w648580333",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 471.9
+ },
+ {
+  "id": "w648580335",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 122.0
+ },
+ {
+  "id": "w648580338",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 120.9
+ },
+ {
+  "id": "w648584379",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 73.2
+ },
+ {
+  "id": "w648584380",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 103.1
+ },
+ {
+  "id": "w648584381",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 55.7
+ },
+ {
+  "id": "w648584382",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 26.0
+ },
+ {
+  "id": "w648584383",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 38.0
+ },
+ {
+  "id": "w648584384",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 21.3
+ },
+ {
+  "id": "w648584385",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 19.0
+ },
+ {
+  "id": "w648584653",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 125.8
+ },
+ {
+  "id": "w648584654",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 79.8
+ },
+ {
+  "id": "w648584655",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 28.4
+ },
+ {
+  "id": "w648584656",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 34.5
+ },
+ {
+  "id": "w648601728",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 72.9
+ },
+ {
+  "id": "w648743186",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 146.9
+ },
+ {
+  "id": "w648743187",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 106.4
+ },
+ {
+  "id": "w648743188",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 109.3
+ },
+ {
+  "id": "w648743189",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 127.3
+ },
+ {
+  "id": "w648743192",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 37.6
+ },
+ {
+  "id": "w648743193",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 61.7
+ },
+ {
+  "id": "w648743194",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 20.2
+ },
+ {
+  "id": "w648743198",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 61.0
+ },
+ {
+  "id": "w648743199",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 46.4
+ },
+ {
+  "id": "w648743200",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 39.7
+ },
+ {
+  "id": "w648743202",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 180.9
+ },
+ {
+  "id": "w648743607",
+  "name": null,
+  "height": 4.27,
+  "source": "estimated",
+  "area": 41.9
+ },
+ {
+  "id": "w648743608",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 193.6
+ },
+ {
+  "id": "w648744027",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 138.4
+ },
+ {
+  "id": "w648744028",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 129.3
+ },
+ {
+  "id": "w648744029",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 79.5
+ },
+ {
+  "id": "w648744031",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 8.1
+ },
+ {
+  "id": "w648744032",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 12.8
+ },
+ {
+  "id": "w648744033",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 60.3
+ },
+ {
+  "id": "w648744034",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 59.4
+ },
+ {
+  "id": "w648744035",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 31.8
+ },
+ {
+  "id": "w648744037",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 24.3
+ },
+ {
+  "id": "w648744216",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 72.3
+ },
+ {
+  "id": "w648744217",
+  "name": null,
+  "height": 7.12,
+  "source": "estimated",
+  "area": 50.3
+ },
+ {
+  "id": "w648744218",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 126.3
+ },
+ {
+  "id": "w648744219",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 33.4
+ },
+ {
+  "id": "w648744220",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 101.6
+ },
+ {
+  "id": "w648744221",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 149.5
+ },
+ {
+  "id": "w648744222",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 48.7
+ },
+ {
+  "id": "w648744223",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 60.7
+ },
+ {
+  "id": "w648754971",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 323.5
+ },
+ {
+  "id": "w648754973",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 60.6
+ },
+ {
+  "id": "w648754974",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 90.6
+ },
+ {
+  "id": "w648754975",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 113.0
+ },
+ {
+  "id": "w648754977",
+  "name": null,
+  "height": 6.99,
+  "source": "measured",
+  "area": 7.3,
+  "unit": "M1.02",
+  "ref": "Calle_Del_Medio.pdf p. 10"
+ },
+ {
+  "id": "w648754977",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 52.1
+ },
+ {
+  "id": "w648754978",
+  "name": null,
+  "height": 10.45,
+  "source": "estimated",
+  "area": 240.9
+ },
+ {
+  "id": "w648754979",
+  "name": null,
+  "height": 9.82,
+  "source": "estimated",
+  "area": 38.8
+ },
+ {
+  "id": "w648754980",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 451.0
+ },
+ {
+  "id": "w648754981",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 76.7
+ },
+ {
+  "id": "w648754982",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 50.3
+ },
+ {
+  "id": "w648754983",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 181.1
+ },
+ {
+  "id": "w648754984",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 46.0
+ },
+ {
+  "id": "w648754985",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 109.3
+ },
+ {
+  "id": "w648754986",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 96.3
+ },
+ {
+  "id": "w648754990",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 100.3
+ },
+ {
+  "id": "w648756687",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 366.5
+ },
+ {
+  "id": "w648756689",
+  "name": null,
+  "height": 8.55,
+  "source": "estimated",
+  "area": 90.1
+ },
+ {
+  "id": "w648756690",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 1013.9
+ },
+ {
+  "id": "w648766494",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 581.6
+ },
+ {
+  "id": "w648766495",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 600.8
+ },
+ {
+  "id": "w648775890",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 45.9
+ },
+ {
+  "id": "w648775892",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 341.0
+ },
+ {
+  "id": "w648775894",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 92.1
+ },
+ {
+  "id": "w648775897",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 69.1
+ },
+ {
+  "id": "w648775899",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 69.1
+ },
+ {
+  "id": "w648775901",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 96.3
+ },
+ {
+  "id": "w648775903",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 104.5
+ },
+ {
+  "id": "w648775905",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 71.9
+ },
+ {
+  "id": "w648775908",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 43.6
+ },
+ {
+  "id": "w648775909",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 53.8
+ },
+ {
+  "id": "w648792286",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 105.3
+ },
+ {
+  "id": "w648792287",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 154.0
+ },
+ {
+  "id": "w648792289",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 261.1
+ },
+ {
+  "id": "w648792290",
+  "name": null,
+  "height": 5.22,
+  "source": "estimated",
+  "area": 35.4
+ },
+ {
+  "id": "w648793014",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 40.9
+ },
+ {
+  "id": "w648800079",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 162.7
+ },
+ {
+  "id": "w648800081",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 80.1
+ },
+ {
+  "id": "w648800083",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 196.9
+ },
+ {
+  "id": "w648800084",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 235.7
+ },
+ {
+  "id": "w648800086",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 282.2
+ },
+ {
+  "id": "w648802630",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 227.9
+ },
+ {
+  "id": "w648802631",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 143.7
+ },
+ {
+  "id": "w648830475",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 91.9
+ },
+ {
+  "id": "w648830476",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 151.1
+ },
+ {
+  "id": "w648886217",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 56.0
+ },
+ {
+  "id": "w650340915",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 395.0
+ },
+ {
+  "id": "w650340916",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 109.5
+ },
+ {
+  "id": "w681272114",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 70.8
+ },
+ {
+  "id": "w1185138663",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 105.7
+ },
+ {
+  "id": "w1308690750",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 113.6
+ },
+ {
+  "id": "w1308690751",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 67.9
+ },
+ {
+  "id": "w1308690752",
+  "name": "Capilla del Santísimo Sacramento",
+  "source": "scan",
+  "area": 36.4
+ },
+ {
+  "id": "w1353969322",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 135.1
+ },
+ {
+  "id": "w1427358610",
+  "name": "Pachapapa",
+  "height": 4.12,
+  "source": "estimated",
+  "area": 566.3
+ },
+ {
+  "id": "w1444372357",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 234.4
+ },
+ {
+  "id": "w1444372358",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 223.6
+ },
+ {
+  "id": "w1444389122",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 304.3
+ },
+ {
+  "id": "w1444389123",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 249.6
+ },
+ {
+  "id": "w1444389127",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 242.8
+ },
+ {
+  "id": "w1444390898",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 138.2
+ },
+ {
+  "id": "w1444390899",
+  "name": null,
+  "height": 7.4,
+  "source": "measured",
+  "area": 6.8,
+  "unit": "9.01",
+  "ref": "Informe_Plaza_de_Armas.pdf p. 54"
+ },
+ {
+  "id": "w1444390899",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 157.5
+ },
+ {
+  "id": "w1444392510",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 129.1
+ },
+ {
+  "id": "w1444392511",
+  "name": null,
+  "height": 7.28,
+  "source": "estimated",
+  "area": 131.2
+ },
+ {
+  "id": "w1444392512",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 154.5
+ },
+ {
+  "id": "w1444392513",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 184.2
+ },
+ {
+  "id": "w1444392514",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 76.5
+ },
+ {
+  "id": "w1444392515",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 336.7
+ },
+ {
+  "id": "w1444392516",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 76.7
+ },
+ {
+  "id": "w1444392518",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 70.1
+ },
+ {
+  "id": "w1444392519",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 71.3
+ },
+ {
+  "id": "w1444392520",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 97.9
+ },
+ {
+  "id": "w1444594568",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 135.9
+ },
+ {
+  "id": "w1444594569",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 143.7
+ },
+ {
+  "id": "w1444594570",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 129.9
+ },
+ {
+  "id": "w1444594571",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 81.1
+ },
+ {
+  "id": "w1444596152",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 84.1
+ },
+ {
+  "id": "w1444596153",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 128.6
+ },
+ {
+  "id": "w1444596154",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 89.0
+ },
+ {
+  "id": "w1444596155",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 119.5
+ },
+ {
+  "id": "w1562434693",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 344.5
+ },
+ {
+  "id": "w1562434694",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 168.5
+ },
+ {
+  "id": "w1562434695",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 420.0
+ },
+ {
+  "id": "w1562434696",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 1040.7
+ },
+ {
+  "id": "w1571218132",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 268.5
+ },
+ {
+  "id": "002783e6-08ac-411e-a888-159c08e43063",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 77.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "0063bfb9-ceeb-473a-afbf-dc526415dd38",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 130.8,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "0127108b-fb97-401a-af5c-09e6464b3fd9",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 72.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "016bac8d-3e18-4102-8c11-a840e4c2277f",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 25.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "022d7b73-dff4-4284-9491-d19ab30c8fa9",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 15.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "02b0b62c-b554-46fa-ba86-f59750d164ac",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 67.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "03acfe00-7122-48d6-a578-00f7044c8929",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 163.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "0656644e-11b7-42a4-b331-73550f5ed1ef",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 35.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "07cafece-8b61-4264-92c8-87c43c3a86bd",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 48.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "083ceeba-36df-4156-a06e-fe718b68b157",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 55.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "08473dca-d106-4a1b-bc4c-d265aba69668",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 46.4,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "09c1b7fa-7776-450c-9d29-472f84111128",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 68.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0a815202-dd23-4527-9843-4a6205276f7b",
+  "name": null,
+  "height": 3.96,
+  "source": "estimated",
+  "area": 39.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0ac4a8cc-fdaa-4582-bd10-6de05bf2a058",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 15.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0bba0fde-f9e2-4e3d-9291-5702f68bf1cb",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 36.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0c7d9671-56fc-4947-89d2-f3358f92e4a0",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 34.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0e226d17-1dcb-4924-b2c8-673fb92f790a",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 20.7,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "0ea9a464-eb2e-4f23-a36f-313d7b515e7f",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 153.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "0f044c39-3a0c-4137-a988-2f73666527cd",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 71.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0f46d5f5-0774-4f8d-8a11-9501f53510cd",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 70.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "0fc25777-c815-493b-9b97-d53cb0059247",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 65.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1187781c-8766-4515-99d4-07ce869eab59",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 72.6,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "151c3149-f1d7-49d3-b76c-2047fd2d0851",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 28.8,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "155b1348-1bd7-40ee-99e1-ae2028431a88",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 83.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "18af778a-9555-4ec6-9ea4-4d53d18015cb",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 17.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "18da7bb3-713d-4aad-abc2-acdc50012ebb",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 197.7,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "19352f6b-b4bc-41a1-942e-32da514a3d42",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 48.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "19d6a0b8-352c-497b-8622-2f82ee1f3976",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 167.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "1a067e41-c66d-4b0d-a1f5-9e37e21a0450",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 46.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1a7b010a-0540-404e-ad40-e25346ec4591",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 129.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "1d3d7a50-7609-499d-beba-b252d7b25a43",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 43.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1d9697a5-89c8-4781-ae12-700577a2743d",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 65.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1da05bca-9380-43a0-a46e-68ab9fd068c0",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 67.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1eb9729c-a5b6-4b97-94fa-125970c16c06",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 196.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1ed6cc20-ff68-463d-9a00-c9aff9a4b421",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 48.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "1f96fe49-2fb3-4678-94b0-74e2f22409e1",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 61.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "200e9901-e5a5-4fba-90f0-9ff3e6f3ff6e",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 15.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2022c63b-5f37-4cd3-8f20-5cd5fdbfc58f",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 85.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "20331303-97b1-48eb-9a9d-3666adf31823",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 21.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "21501d1a-ca90-4144-86fc-b29c9aa17c14",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 61.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "21ca4dd7-4258-4ffc-b010-e5636719c740",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 131.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "21f3a6b5-1ca9-4462-aa3e-cade325f883d",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 27.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "232ff0eb-8936-4bec-9d96-8a2f2d13a71f",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 43.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "246191aa-6a13-47ef-b9ce-77018ff5147e",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 41.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "24743ce4-af5f-44fd-94bc-df2ec585b5e1",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 43.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2604698a-54b7-4c3c-8f32-f7aee33fe20e",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 34.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "26953a0d-fbcb-4305-8fc3-6f76f5c50628",
+  "name": null,
+  "height": 6.97,
+  "source": "estimated",
+  "area": 77.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "279cb1ea-462f-494c-980f-81ad49f773f1",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 73.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2848936f-2237-4c56-8b5b-8c322a79e4b3",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 17.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "29525683-8f57-419a-be8d-ddd8384e5da0",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 39.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2976ddee-03f0-470a-aa9a-41bdd9c64211",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 41.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2aa56b96-ad27-47ce-9a51-04adb0b62af4",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 51.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2bac1b93-fd97-47d8-829d-d98238a05e8e",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 20.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2c40dfbe-54c0-4d22-8724-1c03eae84e46",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 17.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2d10b804-dd0a-4f66-bcb7-bd355ab37e08",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 45.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2dfb673e-38e9-405e-a600-3304e2248607",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 31.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2e59cf06-93e9-47e2-91e6-199ae9ce7f52",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 81.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2feb6617-8730-4c45-925d-c8aa7b83cf6a",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 63.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "2febfa20-65dc-4fab-91ab-ce6db08bd314",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 84.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "3031727c-9def-47d8-9597-317b73e08cef",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 48.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "30f54621-6a95-42fb-9424-1ba3c0bada6b",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 45.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "31f28c70-810b-4437-aa51-4f48f85e11d9",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 50.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "33f98b4c-e293-49f6-a2dc-bf739f1e83f3",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 49.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "3442af11-cd59-4db2-acd3-b147a1353620",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 47.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "349f385b-ca79-4673-aeb9-58f972e01811",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 111.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "34ac78ba-f614-4e40-8fcf-dc3b83ed8ad8",
+  "name": null,
+  "height": 6.33,
+  "source": "estimated",
+  "area": 139.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "36861713-1c82-4ba8-b8e3-99a595e6cf49",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 38.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "394124b6-753e-4a65-b486-46612ffb6721",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 77.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "3c10d993-6a09-4ba0-8e11-36c38bcca261",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 41.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "3c2a9577-ebe2-4d58-a177-fb0cc3551822",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 29.2,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "3c79dfd8-b9cb-4af3-aabd-f0eab2c0034f",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 85.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "3e99c956-4a63-40b1-9ec6-4f6bdb376a8f",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 116.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "3f0aeab8-bb6a-495b-bfa8-1adbc4fd62d3",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 48.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "416143c8-b24b-4b60-aac6-1415d06d81e2",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 65.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "417db86c-e2ee-4e82-8970-edef42266393",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 83.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "41c24663-772b-4d90-bb27-d49ec249a43b",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 76.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "426a2d90-b77d-4ae3-8a36-116208359512",
+  "name": null,
+  "height": 6.17,
+  "source": "estimated",
+  "area": 30.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "428881e9-0679-40af-a9f8-a37b07cb80a3",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 31.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "42c14abe-1c18-4b8d-809e-c7b35c7d5ba6",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 41.7,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "42e946ec-f771-4004-8e66-2297068151a7",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 72.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "43264ee4-d650-4503-85c2-78f6e07e8710",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 43.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "43be5648-8c0f-4cc6-a1f3-7489f2e43fd6",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 56.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "44090981-fda7-4b9a-bb64-908cafc8e719",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 21.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "4427a1c1-af6d-4d5d-baaa-098149edb0f5",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 86.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "464f197a-d56d-4867-8236-6d5f6974fb3b",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 47.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "46d0b962-25c4-41c3-b1e6-b01fee768cbf",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 42.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "47e87bf5-ee20-45d0-b8c6-6e4b03322bdc",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 26.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "488d78e4-5a34-42c4-afcf-89ee1764c01b",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 56.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "491f04b8-6075-4ff6-b8eb-8b57ac4ed234",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 77.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "497ee889-2353-469e-a88e-036ca232ff77",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 77.2,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "498c640f-e82a-448d-ac42-69f3c21d3348",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 109.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "4bb806f9-8f4f-4150-9674-2e075e69dfbc",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 55.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "4be186b4-c886-4c83-bb88-6625f4e844fb",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 29.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "4ca4cea1-2833-4ed0-a0fa-94f01c0abe4d",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 134.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "4f3b98a6-7f6c-4c94-9c1e-1783d707974a",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 99.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "50e63901-9885-44b3-b693-9309189f2aca",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 17.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "534bc867-539f-4b3c-bc37-64c75cb19428",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 68.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "54235ada-3870-4376-bad1-09803123cd7b",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 47.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "5995d30d-8fa1-4ad5-a1d1-90c2323db9a3",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 79.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "599bca2f-ebe5-4bfb-9c9c-f833ce12371a",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 36.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "5a909897-f192-4182-aaf0-ec517692a485",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 40.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "5d452efa-dce1-4f79-af36-3d3bfa041668",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 67.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "60eacb0c-e517-471f-b88f-a1693d96a9ac",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 50.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "61c2d3e4-b69f-4cff-b24d-7f01d655c137",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 78.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "65e9e45c-2862-4a2d-9666-dab844367eac",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 16.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "660732dd-9edb-41f2-b6fd-ecba3d4b6ea8",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 267.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "660fdbc4-8a45-40f5-b2d9-d1a8c4fdb47b",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 136.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "68eaea12-5731-4417-af15-046cc51cce4a",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 70.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "6916d9c9-3a2e-4b61-ad92-a9d54a1f98e5",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 45.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "69ac17d8-6458-4ea4-91fd-779c0fdf9af9",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 105.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "69bef3f1-6db5-4a14-8d1e-489c0e6cce1a",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 48.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "6b2c00f4-a745-49ec-a0c2-eb6f489cb13f",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 42.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "6bd513c9-8437-40b8-b2de-0a3e6e44f15d",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 132.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "6d98fe81-e09e-405d-897d-5a7f3ee601c4",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 112.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7067d60c-14f6-41ff-aeeb-2cb1f71d76d4",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 21.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "708f8c47-c20a-49f7-85b2-555c41fd94f7",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 42.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "72c41922-0616-416e-afa7-477544ba7897",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 32.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "73f943fa-a71d-42f9-821a-cf1b2fbafb65",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 73.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "7484f3e5-83c0-41e9-9229-2aa8e6dea838",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 49.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7619c92e-9286-445e-877b-e1c0c40cb9ca",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 44.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "76b27e30-4363-44ef-bf67-4c0d09e6e5ba",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 67.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "77633f7a-7a2c-445b-baaa-179ea728296b",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 103.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "778c1736-dd54-4d71-9c73-442e258bc7e6",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 197.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7828a55e-a1ed-4e9d-af37-3eb84d88b5b6",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 88.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "78b664b6-ecc5-4cbb-b3ca-3c2c4a4aba72",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 108.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7b495304-92ce-4fc3-b000-e56eefaaf8f0",
+  "name": null,
+  "height": 9.18,
+  "source": "estimated",
+  "area": 150.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7b66e296-8081-49e0-a447-f827aba54b0f",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 78.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "7c0e52d9-7559-4f45-a1ab-5d1741b2bc01",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 32.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "7d38f1d1-04a3-48df-87b8-47c068d09388",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 50.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7e55b6e2-626b-4eb9-900e-08a719e339d0",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 114.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7ee09f70-93ca-4c6c-bed3-027c800a0849",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 24.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "7ee935c6-242d-4e49-a434-f668bd10964d",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 47.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "80505301-7f21-49d5-8443-7a78398e79db",
+  "name": null,
+  "height": 6.17,
+  "source": "estimated",
+  "area": 44.8,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "810c8c15-2887-4c96-8022-9213a8480de0",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 75.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "81a9ff3f-79b3-45f5-993d-b3cb4df53af3",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 40.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "821feb86-4225-40ac-a97e-0260e60f7a96",
+  "name": null,
+  "height": 3.01,
+  "source": "estimated",
+  "area": 137.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "832fb118-3d40-4815-b266-71217cf92a87",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 59.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "843f2ed2-04f6-4785-ab8c-ca9f8ef58fb1",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 69.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "8529f47c-3583-4f8e-b1da-9872f1ce16ae",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 47.6,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "86c17d18-d5d6-4162-b2ec-6a915ede29ab",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 22.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "883e5b36-5cc2-4d3e-b5ed-87104f3bc73a",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 21.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "8906e284-f0c8-4c2a-bbe4-deb815fe9ffc",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 55.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "893803c9-4724-4399-a05f-7c016bd67ee0",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 57.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "8a897f27-7e9b-414a-a04f-0694d690a9ab",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 101.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "8be51c5c-6776-4ea6-8387-9c2cec25cdfa",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 18.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "8dce3e68-6eb2-4d3c-b4a4-f389f7632d85",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 43.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "90f4695f-7e74-4bca-bf71-0b7dcdfe8f08",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 49.8,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "9206798e-9ed1-41e5-b61d-a910292b0505",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 50.2,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "943295f6-a0a4-4ada-b985-25cd2f0366ae",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 117.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "95219ca6-ed1a-4e81-9ce9-2e948d0912a7",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 67.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9653675c-9400-45a5-8a27-289b07bdca70",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 44.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "96760ad2-dc51-47e6-a8f1-d4484d6a169c",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 50.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "96cff147-bce6-4e9c-ac8f-b5092d242460",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 51.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "96f2dafb-131c-46ae-b73f-193797e5ccdf",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 97.6,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "9894b406-d0c3-463b-b25a-7616256bec5c",
+  "name": null,
+  "height": 6.65,
+  "source": "estimated",
+  "area": 137.8,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "9928c3df-3cc1-4d48-940a-5764b6996486",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 190.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "99d53809-88bf-439e-a4cc-8a3d495819e8",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 61.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9ab68c49-a76c-4c30-963c-35c88c6f4acf",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 85.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9b5362a3-7856-46d1-829a-247376d9b4d7",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 31.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9b6b3021-7d53-4ef9-8cd6-79fb4ea252fc",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 41.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9bc49568-e83a-424a-a435-f99019d97750",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 87.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9cd03ad4-db17-4e63-905a-dd77905bafad",
+  "name": null,
+  "height": 5.86,
+  "source": "estimated",
+  "area": 42.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "9d65d1c2-025d-40fa-b351-abfd70058a76",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 61.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "9ddadb44-eeed-4676-bb6d-eabd5508692d",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 60.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a06f7c06-47ec-4ea9-91ee-d52717d5fe62",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 38.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a38e7f3b-bb33-4a52-8173-a22f6e61b50e",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 48.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a4277d23-8598-4f38-9ecf-726bb502c2ce",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 87.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a484a39b-c090-442f-a889-35a44e683824",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 52.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a6d53480-068b-4374-9a49-d71e0b3625da",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 69.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a6f9cef6-d4b5-40d5-a346-7f2f58c6312c",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 74.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a7c4d2fd-5c35-4c17-b05d-12cf2777bb51",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 54.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a875b99b-233e-4f74-8fdd-937516c40f27",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 32.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "a951466d-7325-4455-a308-7f0b1b9af554",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 47.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "aa34fd9f-d0cb-4fde-b986-4f07bdc3be96",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 29.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ab1e1f96-dacb-4fa4-b055-4301426fea0f",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 60.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "aba185a2-08ca-4cd4-ae62-3dbb3ef890f9",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 83.8,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "abf20860-ab70-4cb3-bbd7-df2888c27f94",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 92.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ac14199e-3aae-43ac-99bb-6541ab7e87cf",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 88.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ac447820-1bf0-4c42-bc89-4718ede6262c",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 54.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "aeba770e-44e4-400b-97e4-d0a813071f23",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 45.6,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "aed280ed-daca-4cc7-a8da-48174abe37f0",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 80.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "b020feb7-bf11-4f90-beb2-55edb93b0f53",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 77.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "b05f9fdb-54c9-413f-8bd3-f2288941eadc",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 77.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "b44b6a5c-0632-4cdd-87cc-75b57c13cc9a",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 174.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "b524a630-7596-4c24-8fc3-f85a306e8cc0",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 156.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "b5615fd8-68f8-4ce5-ac6a-f84293103fae",
+  "name": null,
+  "height": 7.6,
+  "source": "estimated",
+  "area": 39.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "b693d169-296d-4bdd-8401-e000b9d3925b",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 23.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "b72343ca-2d94-4374-aa21-d25900abfec5",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 53.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "bbf76406-fa01-4f9f-b7ad-386cbfca8998",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 45.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "bce78dad-ed98-413e-b1b1-8d3863c50c60",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 84.7,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "bd266286-1edf-49e1-b6f3-99c9417b8142",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 17.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "bddbd804-f3fa-4495-a592-984af92c6816",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 36.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "bde20ad8-17dd-43c5-a72a-e6e1d0683b5a",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 26.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "bdff60f8-1ea2-49e4-a493-62fd294cfd4f",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 107.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "be17b740-8ae6-4aac-b8b0-1de620b983ec",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 33.4,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "bfb4b411-37fe-43d1-901b-70b954b15a0a",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 72.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c0503f18-f8b6-4eda-85f2-e1fa1f659bd1",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 19.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c196bc9f-9927-4a09-b306-d22aaa93caf8",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 74.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c34558d6-ffc2-4212-92bf-c0c64b8717d5",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 71.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c3977aef-94fe-40ac-a564-96fa6685e1d2",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 104.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c3aeaf57-4ce8-45de-b8b2-408880507fb9",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 50.4,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "c5639ed0-7863-41c3-838c-e288d3a68d3b",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 44.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c62d5cb9-020f-4214-a167-a316762ab8e3",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 91.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c63a0355-cc77-4eab-87be-fd4bf5d08a06",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 53.2,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "c799f9d0-7b84-40cc-ae60-ab28eeb0fc7d",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 140.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c9222fa9-d0f0-4e73-81ad-bb246e48737b",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 135.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "c9a399c1-718f-463e-8f8b-ddb787a3e766",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 73.2,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "c9a760c8-6ae4-405d-8107-d2bc3da9d04c",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 50.0,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "cbae5655-a659-46be-9e44-c739047c2f28",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 18.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "cdf6e049-3ae2-463a-b866-41e292f91217",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 68.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d131f5ea-71b7-4c36-86fa-1fdf724c3987",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 102.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d181793f-9f85-4e3b-8ad7-0ec51812d7a2",
+  "name": null,
+  "height": 4.75,
+  "source": "estimated",
+  "area": 161.4,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "d2307347-c735-4ff4-9b18-e53384724d63",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 24.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d45bee27-5ab7-44db-8681-5a3dccc18663",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 561.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d4adfdff-1191-43f4-898a-5b68af67e9bd",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 42.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d51d67a8-f0dc-434a-a5a0-8237334da674",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 37.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d5957c62-6a71-45aa-bee1-cb679cbf245c",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 16.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d708abe9-e6f3-4462-975f-aa1cd3cf375b",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 42.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d72cd0a1-0443-4781-931f-b866373a4f8f",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 97.4,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d7a70d80-f6e5-43f2-b108-30727047e74f",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 92.1,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d97a0f11-ed19-4ef0-bfd9-44e5990111f4",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 63.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d9883df5-7df2-4b81-8b1a-7bd6ca010586",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 73.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "d9da2661-80c4-4d1c-99ec-7b902eff8806",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 62.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "dadac423-35cd-49b4-8604-11f41133dd7b",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 41.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e198c968-7f16-4a50-a99d-3c8622c6a0ee",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 51.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e1e2f511-9efc-423f-8d1d-e477f6bbbc33",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 45.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e6103c5d-49bb-4a8e-90da-11e911f8c79b",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 48.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e6268255-63bc-4363-869d-9f1aa1ae7d13",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 15.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e662b909-8531-48ce-866e-bc2d6a23660b",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 44.5,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "e8d6a422-28ef-4da0-a1c5-e16d773b945e",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 68.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e8f6cfd1-0d1e-4b0b-a09b-705aaea1d92b",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 58.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "e9c9a066-43d1-42e7-8183-00a2662febbc",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 60.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ebd562ba-7438-41ab-9653-e9b6074f8347",
+  "name": null,
+  "height": 5.38,
+  "source": "estimated",
+  "area": 30.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ebfa7242-9758-41c7-880e-36e3ec95362a",
+  "name": null,
+  "height": 5.07,
+  "source": "estimated",
+  "area": 80.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ec76a36c-2529-43b9-8926-f517bf209e49",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 35.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "eee0be08-d708-4859-bb14-3606d1150b33",
+  "name": null,
+  "height": 2.8,
+  "source": "estimated",
+  "area": 42.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "efd079e7-c7a3-45f2-9c64-d35ed69e54c3",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 50.3,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "efda7627-f7c8-4238-860a-710dfd84353e",
+  "name": null,
+  "height": 6.02,
+  "source": "estimated",
+  "area": 32.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f09ff61b-bdae-47e3-9636-d5ac5346d167",
+  "name": null,
+  "height": 7.0,
+  "source": "default",
+  "area": 34.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f10d99ee-d91f-4dea-ba55-a7186042a6cc",
+  "name": null,
+  "height": 4.43,
+  "source": "estimated",
+  "area": 52.1,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "f272e1e2-4bd2-4190-9970-b5bb843267a6",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 93.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f35af61d-dab8-4432-b120-f047bbf1e2c6",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 42.0,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f4aa3293-19d1-44c3-9db9-0f42684a78b0",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 21.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f593bd19-d215-4f16-9599-5f07bfa691ab",
+  "name": null,
+  "height": 3.8,
+  "source": "estimated",
+  "area": 21.5,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f846f2dd-2094-4852-ab79-c0e5ea12bdbc",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 67.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "f978f156-415b-47ee-825f-6296c1664f5a",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 92.7,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "fa971863-c065-40b9-84ae-17c01ef3682a",
+  "name": null,
+  "height": 4.12,
+  "source": "estimated",
+  "area": 106.9,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "fc55d673-653f-401b-9d50-66f4f2299f2e",
+  "name": null,
+  "height": 3.48,
+  "source": "estimated",
+  "area": 40.3,
+  "footprint": "Microsoft ML Buildings"
+ },
+ {
+  "id": "fc8795d7-f4e6-4af2-86b1-3c6333cd158a",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 41.2,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ff4896d4-cea5-48cc-a48a-d5fa0407ed47",
+  "name": null,
+  "height": 2.85,
+  "source": "estimated",
+  "area": 161.6,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "ff8da8df-e0e2-4f54-a532-b70b67c8aad3",
+  "name": null,
+  "height": 3.17,
+  "source": "estimated",
+  "area": 66.8,
+  "footprint": "Google Open Buildings"
+ },
+ {
+  "id": "p1",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 69.6,
+  "footprint": "photographs"
+ },
+ {
+  "id": "p2",
+  "name": null,
+  "height": 7.92,
+  "source": "estimated",
+  "area": 177.6,
+  "footprint": "photographs"
+ },
+ {
+  "id": "p3",
+  "name": null,
+  "height": 5.7,
+  "source": "estimated",
+  "area": 143.2,
+  "footprint": "photographs"
+ }
+]

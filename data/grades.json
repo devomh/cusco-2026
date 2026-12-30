@@ -1,0 +1,3476 @@
+{
+ "note": "Rises between two points, measured in openly licensed photographs (Wikimedia Commons) against level lines on the fronts; metres, one standard error.",
+ "rises": [
+  {
+   "street": "Huaynapata",
+   "from": [
+    48,
+    234.7
+   ],
+   "to": [
+    66.1,
+    243.2
+   ],
+   "rise": -0.16,
+   "error": 0.24,
+   "photos": [
+    "CEBE San Francisco de Asís, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    71.5,
+    247.8
+   ],
+   "to": [
+    88.1,
+    256.6
+   ],
+   "rise": -1.13,
+   "error": 0.28,
+   "photos": [
+    "Waynapata del Cusco.jpg",
+    "Casa Pacheco, Calle Waynapata 385, Barrio de San Cristóbal.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    1.6,
+    209.8
+   ],
+   "to": [
+    14.6,
+    216.7
+   ],
+   "rise": 0.0,
+   "error": 0.44,
+   "photos": [
+    "Mirador cusqueño de Waynapata.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco",
+   "from": [
+    88.1,
+    256.6
+   ],
+   "to": [
+    83.1,
+    265.8
+   ],
+   "rise": 1.05,
+   "error": 0.31,
+   "photos": [
+    "Casa Pacheco, Calle Waynapata 385, Barrio de San Cristóbal.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    1,
+    204
+   ],
+   "to": [
+    -8,
+    226
+   ],
+   "rise": 3.57,
+   "error": 0.48,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 02.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -8,
+    226
+   ],
+   "to": [
+    -19.5,
+    254
+   ],
+   "rise": 5.15,
+   "error": 0.76,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 02.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    3,
+    205
+   ],
+   "to": [
+    -17,
+    248
+   ],
+   "rise": 6.64,
+   "error": 1.19,
+   "photos": [
+    "Calle cusqueña - Arco Iris.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -17,
+    248
+   ],
+   "to": [
+    -32,
+    286
+   ],
+   "rise": 8.17,
+   "error": 1.63,
+   "photos": [
+    "Calle cusqueña - Arco Iris.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    3,
+    205
+   ],
+   "to": [
+    -31,
+    289
+   ],
+   "rise": 15.41,
+   "error": 1.81,
+   "photos": [
+    "Calle cusqueña - Arco Iris.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -19.5,
+    254
+   ],
+   "to": [
+    -26,
+    270
+   ],
+   "rise": 4.14,
+   "error": 0.86,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 02.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -35,
+    291
+   ],
+   "to": [
+    -50,
+    321
+   ],
+   "rise": 9.73,
+   "error": 1.68,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 25.jpg"
+   ]
+  },
+  {
+   "street": "Balcon Turistico steps",
+   "from": [
+    -105,
+    156.5
+   ],
+   "to": [
+    -121,
+    141
+   ],
+   "rise": -7.57,
+   "error": 1.11,
+   "photos": [
+    "Bajada de la calle Teqsicocha.jpg"
+   ]
+  },
+  {
+   "street": "Teqsicocha",
+   "from": [
+    -129.2,
+    138.6
+   ],
+   "to": [
+    -124,
+    142.3
+   ],
+   "rise": 0.82,
+   "error": 0.13,
+   "photos": [
+    "Jewish restraunt in Cusco.jpeg"
+   ]
+  },
+  {
+   "street": "Teqsicocha",
+   "from": [
+    -126.6,
+    132.2
+   ],
+   "to": [
+    -145,
+    117
+   ],
+   "rise": 0.6,
+   "error": 0.72,
+   "photos": [
+    "Bajada de la calle Teqsicocha.jpg"
+   ]
+  },
+  {
+   "street": "Procuradores",
+   "from": [
+    -49,
+    45
+   ],
+   "to": [
+    -75,
+    74
+   ],
+   "rise": 1.75,
+   "error": 0.58,
+   "photos": [
+    "Cusco streets IMG-20241116-WA0093 04.jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -60.5,
+    110.5
+   ],
+   "to": [
+    -47,
+    95.5
+   ],
+   "rise": -1.88,
+   "error": 0.3,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -65,
+    115.5
+   ],
+   "to": [
+    -22,
+    68
+   ],
+   "rise": -5.7,
+   "error": 0.83,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -45.8,
+    95.9
+   ],
+   "to": [
+    -37.7,
+    86.8
+   ],
+   "rise": -0.79,
+   "error": 0.24,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -50,
+    99.5
+   ],
+   "to": [
+    -21,
+    66
+   ],
+   "rise": -3.85,
+   "error": 0.58,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -70,
+    121
+   ],
+   "to": [
+    -45,
+    92
+   ],
+   "rise": -2.87,
+   "error": 0.57,
+   "photos": [
+    "Calle Suecia (Cusco).jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -53,
+    102
+   ],
+   "to": [
+    -89,
+    142.5
+   ],
+   "rise": 4.61,
+   "error": 0.7,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 03.jpg"
+   ]
+  },
+  {
+   "street": "Suecia",
+   "from": [
+    -132,
+    191
+   ],
+   "to": [
+    -103,
+    158
+   ],
+   "rise": -4.61,
+   "error": 1.32,
+   "photos": [
+    "Vista Calle Suecia.jpg"
+   ]
+  },
+  {
+   "street": "Plateros",
+   "from": [
+    -162,
+    36
+   ],
+   "to": [
+    -122,
+    -4
+   ],
+   "rise": -0.85,
+   "error": 0.74,
+   "photos": [
+    "Calle Plateros - Cusco - Peru - view towards Plaza Haukaypata.jpg"
+   ]
+  },
+  {
+   "street": "Plateros",
+   "from": [
+    -125,
+    2
+   ],
+   "to": [
+    -175,
+    52
+   ],
+   "rise": 0.49,
+   "error": 0.71,
+   "photos": [
+    "Inca Road.jpg"
+   ]
+  },
+  {
+   "street": "Espaderos",
+   "from": [
+    -110,
+    -36
+   ],
+   "to": [
+    -121,
+    -45
+   ],
+   "rise": 0.68,
+   "error": 0.21,
+   "photos": [
+    "Balcones del centro histórico de Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    48,
+    234.7
+   ],
+   "to": [
+    66.1,
+    243.2
+   ],
+   "rise": -0.2,
+   "error": 0.2,
+   "photos": [
+    "CEBE San Francisco de Asís, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    71.5,
+    247.8
+   ],
+   "to": [
+    88.1,
+    256.6
+   ],
+   "rise": -1.5,
+   "error": 0.32,
+   "photos": [
+    "Casa Pacheco, Calle Waynapata 385, Barrio de San Cristóbal.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    97.5,
+    250
+   ],
+   "to": [
+    90.2,
+    246.3
+   ],
+   "rise": 1.01,
+   "error": 0.12,
+   "photos": [
+    "Fachada Colegio María Auxiliadora, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    90.2,
+    246.3
+   ],
+   "to": [
+    84.5,
+    243.5
+   ],
+   "rise": 0.51,
+   "error": 0.12,
+   "photos": [
+    "Fachada Colegio María Auxiliadora, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    84.5,
+    243.5
+   ],
+   "to": [
+    69,
+    235.5
+   ],
+   "rise": 0.68,
+   "error": 0.26,
+   "photos": [
+    "Fachada Colegio María Auxiliadora, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    1.6,
+    209.8
+   ],
+   "to": [
+    14.6,
+    216.7
+   ],
+   "rise": 0.22,
+   "error": 0.37,
+   "photos": [
+    "Mirador cusqueño de Waynapata.jpg"
+   ]
+  },
+  {
+   "street": "Huaynapata",
+   "from": [
+    -103,
+    161
+   ],
+   "to": [
+    -94,
+    169
+   ],
+   "rise": 3.01,
+   "error": 0.6,
+   "photos": [
+    "Subida de la calle Huaynapata.jpg"
+   ]
+  },
+  {
+   "street": "Teqsicocha",
+   "from": [
+    -129.2,
+    138.6
+   ],
+   "to": [
+    -124,
+    142.3
+   ],
+   "rise": 0.59,
+   "error": 0.12,
+   "photos": [
+    "Jewish restraunt in Cusco.jpeg",
+    "Juda restoracio Sueño Azul en strato Teqsicocha (Kusko).jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -37.7,
+    86.8
+   ],
+   "to": [
+    -32.5,
+    80.5
+   ],
+   "rise": -0.56,
+   "error": 0.12,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -33,
+    82
+   ],
+   "to": [
+    -20,
+    66
+   ],
+   "rise": -2.06,
+   "error": 0.62,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -53.9,
+    104.3
+   ],
+   "to": [
+    -37.7,
+    86.8
+   ],
+   "rise": -1.72,
+   "error": 0.29,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 01.jpg",
+    "Calle Suecia, Centro histórico Cusco 03.jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -53.9,
+    104.3
+   ],
+   "to": [
+    -66.5,
+    118.1
+   ],
+   "rise": 1.03,
+   "error": 0.28,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 03.jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -66.5,
+    118.1
+   ],
+   "to": [
+    -78,
+    130
+   ],
+   "rise": 1.32,
+   "error": 0.33,
+   "photos": [
+    "Calle Suecia, Centro histórico Cusco 03.jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -90,
+    138
+   ],
+   "to": [
+    -70,
+    117
+   ],
+   "rise": -3.33,
+   "error": 0.58,
+   "photos": [
+    "Calle Suecia (Cusco).jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -104,
+    160
+   ],
+   "to": [
+    -43,
+    92
+   ],
+   "rise": -8.68,
+   "error": 1.37,
+   "photos": [
+    "Vista Calle Suecia.jpg"
+   ]
+  },
+  {
+   "street": "Calle Suecia",
+   "from": [
+    -115.1,
+    174.6
+   ],
+   "to": [
+    -108.6,
+    166.4
+   ],
+   "rise": -1.1,
+   "error": 0.21,
+   "photos": [
+    "Vista Calle Suecia.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -6,
+    206
+   ],
+   "to": [
+    -18,
+    234
+   ],
+   "rise": 4.26,
+   "error": 0.76,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 02.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -20,
+    238
+   ],
+   "to": [
+    -34,
+    270
+   ],
+   "rise": 7.68,
+   "error": 1.4,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 02.jpg",
+    "Calle cusqueña - Arco Iris.jpg"
+   ]
+  },
+  {
+   "street": "Arco Iris",
+   "from": [
+    -6,
+    206
+   ],
+   "to": [
+    -36,
+    280
+   ],
+   "rise": 14.77,
+   "error": 2.0,
+   "photos": [
+    "Calle cusqueña - Arco Iris.jpg",
+    "Calles del Centro Histórico, Cusco 2026 02.jpg"
+   ]
+  },
+  {
+   "street": "Kiskapata",
+   "from": [
+    -36,
+    274
+   ],
+   "to": [
+    -48,
+    268
+   ],
+   "rise": 1.07,
+   "error": 0.54,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 24.jpg"
+   ]
+  },
+  {
+   "street": "Procuradores",
+   "from": [
+    -80,
+    87
+   ],
+   "to": [
+    -54,
+    49
+   ],
+   "rise": -1.7,
+   "error": 0.69,
+   "photos": [
+    "Cusco streets IMG-20241116-WA0093 04.jpg"
+   ]
+  },
+  {
+   "street": "Plateros",
+   "from": [
+    -130,
+    9.8
+   ],
+   "to": [
+    -107.3,
+    -12.6
+   ],
+   "rise": -0.86,
+   "error": 0.51,
+   "photos": [
+    "Inca Road.jpg"
+   ]
+  },
+  {
+   "street": "Plateros",
+   "from": [
+    -162.3,
+    28.3
+   ],
+   "to": [
+    -146.2,
+    13.7
+   ],
+   "rise": -0.39,
+   "error": 0.28,
+   "photos": [
+    "Calle Plateros - Cusco - Peru - view towards Plaza Haukaypata.jpg"
+   ]
+  },
+  {
+   "street": "Plateros",
+   "from": [
+    -146.2,
+    13.7
+   ],
+   "to": [
+    -125,
+    -8.5
+   ],
+   "rise": -0.71,
+   "error": 0.49,
+   "photos": [
+    "Calle Plateros - Cusco - Peru - view towards Plaza Haukaypata.jpg"
+   ]
+  },
+  {
+   "street": "Plateros",
+   "from": [
+    -199.2,
+    76.1
+   ],
+   "to": [
+    -163.8,
+    42.7
+   ],
+   "rise": -1.07,
+   "error": 0.63,
+   "photos": [
+    "Calle Plateros - Cusco - Peru - at night.jpg"
+   ]
+  },
+  {
+   "street": "Espaderos",
+   "from": [
+    -121.5,
+    -45.2
+   ],
+   "to": [
+    -110,
+    -36
+   ],
+   "rise": -0.81,
+   "error": 0.32,
+   "photos": [
+    "Balcones del centro histórico de Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Palacio",
+   "from": [
+    111,
+    233.1
+   ],
+   "to": [
+    101.1,
+    251.8
+   ],
+   "rise": 2.33,
+   "error": 0.32,
+   "photos": [
+    "Fachada Colegio María Auxiliadora, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco",
+   "from": [
+    88.1,
+    256.6
+   ],
+   "to": [
+    83.1,
+    265.8
+   ],
+   "rise": 1.15,
+   "error": 0.21,
+   "photos": [
+    "Casa Pacheco, Calle Waynapata 385, Barrio de San Cristóbal.jpg"
+   ]
+  },
+  {
+   "street": "Cuesta del Almirante",
+   "from": [
+    36,
+    27
+   ],
+   "to": [
+    48.5,
+    45.5
+   ],
+   "rise": 3.06,
+   "error": 0.49,
+   "photos": [
+    "Cuesta del Almirante - memoria colonial, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Cordoba del Tucuman",
+   "from": [
+    53,
+    65.5
+   ],
+   "to": [
+    67.8,
+    72
+   ],
+   "rise": 1.62,
+   "error": 0.36,
+   "photos": [
+    "Fachada del Museo Inka 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataud",
+   "from": [
+    52,
+    65.7
+   ],
+   "to": [
+    36,
+    93.3
+   ],
+   "rise": 2.71,
+   "error": 0.45,
+   "photos": [
+    "Fuente Colegio San Francisco de Borja 01.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataud",
+   "from": [
+    30,
+    95
+   ],
+   "to": [
+    9,
+    140
+   ],
+   "rise": 3.23,
+   "error": 1.49,
+   "photos": [
+    "Calle Ataud.jpg"
+   ]
+  },
+  {
+   "street": "Purgatorio",
+   "from": [
+    110.5,
+    102
+   ],
+   "to": [
+    98,
+    125
+   ],
+   "rise": 3.14,
+   "error": 0.79,
+   "photos": [
+    "Calle Purgatorio, Centro Histórico del Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Cordoba del Tucuman",
+   "from": [
+    140,
+    109
+   ],
+   "to": [
+    120,
+    98
+   ],
+   "rise": -0.34,
+   "error": 0.46,
+   "photos": [
+    "Entorno de la Plazoleta Nazarenas, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    137.5,
+    111.5
+   ],
+   "to": [
+    128,
+    129
+   ],
+   "rise": 0.7,
+   "error": 0.26,
+   "photos": [
+    "Entorno de la Plazoleta Nazarenas, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    147.5,
+    96
+   ],
+   "to": [
+    142,
+    107
+   ],
+   "rise": 0.68,
+   "error": 0.18,
+   "photos": [
+    "Entorno de la Plazoleta Nazarenas, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    160.3,
+    151.5
+   ],
+   "to": [
+    165,
+    143
+   ],
+   "rise": -0.54,
+   "error": 0.13,
+   "photos": [
+    "Portón en el Centro Histórico, Cusco 2026 06.jpg"
+   ]
+  },
+  {
+   "street": "Calle Palacio at the Hotel Monasterio portal",
+   "from": [
+    192.3,
+    98.5
+   ],
+   "to": [
+    196.8,
+    90.1
+   ],
+   "rise": -0.54,
+   "error": 0.12,
+   "photos": [
+    "Belmond Hotel Monasterio, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    125,
+    140
+   ],
+   "to": [
+    148,
+    152
+   ],
+   "rise": 0.0,
+   "error": 0.65,
+   "photos": [
+    "Casa Cabrera Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Palacio",
+   "from": [
+    154.5,
+    155
+   ],
+   "to": [
+    139,
+    184
+   ],
+   "rise": 1.58,
+   "error": 0.66,
+   "photos": [
+    "Centro histórico de Cusco - La simetría de Pumacurco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Palacio",
+   "from": [
+    128.7,
+    208.6
+   ],
+   "to": [
+    141.2,
+    186.2
+   ],
+   "rise": -2.69,
+   "error": 0.64,
+   "photos": [
+    "Centro histórico de Cusco - Muros coloniales sobre bases incas.jpg"
+   ]
+  },
+  {
+   "street": "Calle Palacio",
+   "from": [
+    107.5,
+    249
+   ],
+   "to": [
+    113.5,
+    237.5
+   ],
+   "rise": -0.69,
+   "error": 0.19,
+   "photos": [
+    "Portón en el Centro Histórico, Cusco 2026 05.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco at the corner of Ladrillos",
+   "from": [
+    99.8,
+    263.5
+   ],
+   "to": [
+    106,
+    252
+   ],
+   "rise": -1.05,
+   "error": 0.2,
+   "photos": [
+    "Centro histórico de Cusco - Esquinas con sabor antiguo.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco",
+   "from": [
+    97,
+    262
+   ],
+   "to": [
+    67,
+    326
+   ],
+   "rise": 6.5,
+   "error": 1.27,
+   "photos": [
+    "Centro histórico de Cusco - Perspectiva de adoquines y fachadas tradicionales.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco",
+   "from": [
+    81,
+    295
+   ],
+   "to": [
+    69,
+    321
+   ],
+   "rise": 3.72,
+   "error": 0.86,
+   "photos": [
+    "Centro histórico de Cusco - Balcones barrocos y calles con historia.jpg"
+   ]
+  },
+  {
+   "street": "Ladrillos",
+   "from": [
+    104,
+    254.5
+   ],
+   "to": [
+    125,
+    264.5
+   ],
+   "rise": -0.47,
+   "error": 0.93,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 16.jpg"
+   ]
+  },
+  {
+   "street": "Siete Culebras",
+   "from": [
+    222,
+    156
+   ],
+   "to": [
+    181,
+    134.5
+   ],
+   "rise": 0.46,
+   "error": 1.39,
+   "photos": [
+    "Calle 7 culebras - longitudinal.jpg"
+   ]
+  },
+  {
+   "street": "Terrace in front of Colegio San Francisco de Borja",
+   "from": [
+    5,
+    76.5
+   ],
+   "to": [
+    30,
+    87.5
+   ],
+   "rise": 0.14,
+   "error": 0.41,
+   "photos": [
+    "Fuente Colegio San Francisco de Borja 01.jpg"
+   ]
+  },
+  {
+   "street": "Cuesta del Almirante",
+   "from": [
+    33.1,
+    23.5
+   ],
+   "to": [
+    35.4,
+    26.9
+   ],
+   "rise": 0.49,
+   "error": 0.12,
+   "photos": [
+    "Cuesta del Almirante - memoria colonial, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Cuesta del Almirante",
+   "from": [
+    35.4,
+    26.9
+   ],
+   "to": [
+    38.3,
+    31.2
+   ],
+   "rise": 0.83,
+   "error": 0.13,
+   "photos": [
+    "Cuesta del Almirante - memoria colonial, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Cuesta del Almirante",
+   "from": [
+    38.3,
+    31.2
+   ],
+   "to": [
+    44.8,
+    41
+   ],
+   "rise": 1.71,
+   "error": 0.29,
+   "photos": [
+    "Cuesta del Almirante - memoria colonial, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Cuesta del Almirante",
+   "from": [
+    33.1,
+    23.5
+   ],
+   "to": [
+    44.8,
+    41
+   ],
+   "rise": 3.05,
+   "error": 0.38,
+   "photos": [
+    "Cuesta del Almirante - memoria colonial, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Museo Inka front",
+   "from": [
+    53.5,
+    65.7
+   ],
+   "to": [
+    61,
+    69
+   ],
+   "rise": 0.9,
+   "error": 0.2,
+   "photos": [
+    "Fachada del Museo Inka 02.jpg",
+    "Fachada del Museo Inka 01.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataúd",
+   "from": [
+    51.8,
+    65.3
+   ],
+   "to": [
+    47.1,
+    73.5
+   ],
+   "rise": 0.97,
+   "error": 0.12,
+   "photos": [
+    "Fuente Colegio San Francisco de Borja 01.jpg",
+    "Fuente Colegio San Francisco de Borja 02.jpg",
+    "Colegio Real San Francisco de Borja, Centro Histórico de Cusco.jpg",
+    "Calle Ataud.jpg",
+    "Fachada Colegio San Borja, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataúd",
+   "from": [
+    47.1,
+    73.5
+   ],
+   "to": [
+    41.9,
+    82.4
+   ],
+   "rise": 1.05,
+   "error": 0.15,
+   "photos": [
+    "Fuente Colegio San Francisco de Borja 01.jpg",
+    "Calle Ataud.jpg",
+    "Fachada Colegio San Borja, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataúd",
+   "from": [
+    41.9,
+    82.4
+   ],
+   "to": [
+    35.6,
+    93.4
+   ],
+   "rise": 1.57,
+   "error": 0.16,
+   "photos": [
+    "Fuente Colegio San Francisco de Borja 01.jpg",
+    "Calle Ataud.jpg",
+    "Fachada Colegio San Borja, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataúd",
+   "from": [
+    51.8,
+    65.3
+   ],
+   "to": [
+    35.6,
+    93.4
+   ],
+   "rise": 3.6,
+   "error": 0.32,
+   "photos": [
+    "Fuente Colegio San Francisco de Borja 01.jpg",
+    "Calle Ataud.jpg",
+    "Fachada Colegio San Borja, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Ataúd",
+   "from": [
+    35.7,
+    93.4
+   ],
+   "to": [
+    13,
+    124
+   ],
+   "rise": 3.05,
+   "error": 0.95,
+   "photos": [
+    "Calle Ataud.jpg",
+    "Colegio Real San Francisco de Borja, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Terrace in front of Colegio San Francisco de Borja",
+   "from": [
+    21.4,
+    84.2
+   ],
+   "to": [
+    31.3,
+    89.2
+   ],
+   "rise": 0.0,
+   "error": 0.12,
+   "photos": [
+    "Fachada Colegio San Borja, Cusco 02.jpg",
+    "Fuente Colegio San Francisco de Borja 01.jpg"
+   ]
+  },
+  {
+   "street": "Córdoba del Tucumán",
+   "from": [
+    141,
+    107.6
+   ],
+   "to": [
+    129,
+    101.5
+   ],
+   "rise": 1.21,
+   "error": 0.27,
+   "photos": [
+    "Entorno de la Plazoleta Nazarenas, Centro Histórico de Cusco.jpg",
+    "Calle Córdoba del Tucumán.jpg"
+   ]
+  },
+  {
+   "street": "Córdoba del Tucumán",
+   "from": [
+    102.4,
+    87.1
+   ],
+   "to": [
+    72.1,
+    70.9
+   ],
+   "rise": -2.23,
+   "error": 0.86,
+   "photos": [
+    "Strato Córdoba del Tucumán (Kusko) 01.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    145.5,
+    100.1
+   ],
+   "to": [
+    141.7,
+    107.6
+   ],
+   "rise": 0.29,
+   "error": 0.12,
+   "photos": [
+    "Entorno de la Plazoleta Nazarenas, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    138.3,
+    110
+   ],
+   "to": [
+    133,
+    119.7
+   ],
+   "rise": 0.65,
+   "error": 0.17,
+   "photos": [
+    "Entorno de la Plazoleta Nazarenas, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta de Nazarenas",
+   "from": [
+    167,
+    140
+   ],
+   "to": [
+    181,
+    90
+   ],
+   "rise": -3.37,
+   "error": 1.56,
+   "photos": [
+    "Paisaje urbano de la Plazoleta Nazarenas hacia las montañas, Centro Histórico de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Purgatorio",
+   "from": [
+    113.5,
+    99.5
+   ],
+   "to": [
+    103,
+    119
+   ],
+   "rise": 1.44,
+   "error": 0.78,
+   "photos": [
+    "Calle Purgatorio, Centro Histórico del Cusco.jpg",
+    "Calles del Centro Histórico, Cusco 2026 09.jpg"
+   ]
+  },
+  {
+   "street": "Siete Culebras",
+   "from": [
+    186,
+    137
+   ],
+   "to": [
+    211,
+    150.7
+   ],
+   "rise": 0.0,
+   "error": 1.28,
+   "photos": [
+    "Calle 7 culebras - longitudinal.jpg"
+   ]
+  },
+  {
+   "street": "Calle Palacio",
+   "from": [
+    149,
+    161
+   ],
+   "to": [
+    131,
+    195
+   ],
+   "rise": 0.58,
+   "error": 1.15,
+   "photos": [
+    "Centro histórico de Cusco - La simetría de Pumacurco.jpg",
+    "Strato Palacio (Kusko) nokte.jpg"
+   ]
+  },
+  {
+   "street": "Calle Palacio",
+   "from": [
+    128.7,
+    208.6
+   ],
+   "to": [
+    121.6,
+    222.2
+   ],
+   "rise": 0.92,
+   "error": 0.54,
+   "photos": [
+    "Centro histórico de Cusco - Muros coloniales sobre bases incas.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco",
+   "from": [
+    102.5,
+    257.9
+   ],
+   "to": [
+    99.9,
+    263.3
+   ],
+   "rise": 0.39,
+   "error": 0.12,
+   "photos": [
+    "Centro histórico de Cusco - Esquinas con sabor antiguo.jpg"
+   ]
+  },
+  {
+   "street": "Pumacurco",
+   "from": [
+    100,
+    258
+   ],
+   "to": [
+    88,
+    283
+   ],
+   "rise": 1.53,
+   "error": 0.55,
+   "photos": [
+    "Centro histórico de Cusco - Perspectiva de adoquines y fachadas tradicionales.jpg",
+    "Calles del Centro Histórico, Cusco 2026 01.jpg"
+   ]
+  },
+  {
+   "street": "Ladrillos",
+   "from": [
+    105,
+    259
+   ],
+   "to": [
+    118,
+    265
+   ],
+   "rise": -0.57,
+   "error": 0.72,
+   "photos": [
+    "Calles del Centro Histórico, Cusco 2026 16.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    126.6,
+    -43
+   ],
+   "to": [
+    133.6,
+    -39.9
+   ],
+   "rise": 0.13,
+   "error": 0.12,
+   "photos": [
+    "Muro litico de calle Triunfo, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    146.7,
+    -31.3
+   ],
+   "to": [
+    161.3,
+    -22.7
+   ],
+   "rise": 0.46,
+   "error": 0.25,
+   "photos": [
+    "Calle Triunfo N° 338, nucleo historico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    146.7,
+    -31.3
+   ],
+   "to": [
+    161.3,
+    -22.7
+   ],
+   "rise": 0.68,
+   "error": 0.51,
+   "photos": [
+    "Calle Triunfo - Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    173.5,
+    -16.7
+   ],
+   "to": [
+    180.4,
+    -13
+   ],
+   "rise": 0.34,
+   "error": 0.12,
+   "photos": [
+    "Portada y Balcón en Calle Triunfo Cusco Peru 65.jpg"
+   ]
+  },
+  {
+   "street": "Herrajes",
+   "from": [
+    237.3,
+    16.9
+   ],
+   "to": [
+    241,
+    10
+   ],
+   "rise": -0.47,
+   "error": 0.14,
+   "photos": [
+    "Altstadt Cusco Peru 64.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    247.5,
+    22.7
+   ],
+   "to": [
+    241.5,
+    19.3
+   ],
+   "rise": -0.28,
+   "error": 0.17,
+   "photos": [
+    "Portón en el Centro Histórico, Cusco 2026 04.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    254,
+    26.4
+   ],
+   "to": [
+    267,
+    33.8
+   ],
+   "rise": -0.84,
+   "error": 0.22,
+   "photos": [
+    "Calle hatunrumiyoq, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    257,
+    28.1
+   ],
+   "to": [
+    281.5,
+    42
+   ],
+   "rise": -1.46,
+   "error": 0.42,
+   "photos": [
+    "Calle hatunrumiyoq, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    257,
+    28.1
+   ],
+   "to": [
+    277,
+    39.6
+   ],
+   "rise": -1.02,
+   "error": 0.35,
+   "photos": [
+    "Peru - Cusco 163 - Calle Hatunrumiyoc (8111165707).jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    287.5,
+    45.6
+   ],
+   "to": [
+    273.4,
+    37.5
+   ],
+   "rise": 0.57,
+   "error": 0.41,
+   "photos": [
+    "Calle Hatu Rumiyoq del Centro Histórico, Cusco 2026 01.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    270.8,
+    41.8
+   ],
+   "to": [
+    282.3,
+    47.4
+   ],
+   "rise": -1.15,
+   "error": 0.45,
+   "photos": [
+    "Hatunrumiyoc N.451.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    320.7,
+    68.9
+   ],
+   "to": [
+    293.3,
+    53.2
+   ],
+   "rise": 1.74,
+   "error": 0.95,
+   "photos": [
+    "Altstadt Cusco Peru 61.jpg"
+   ]
+  },
+  {
+   "street": "Inka Roq'a",
+   "from": [
+    262,
+    -25
+   ],
+   "to": [
+    284.9,
+    -14.1
+   ],
+   "rise": 0.13,
+   "error": 0.63,
+   "photos": [
+    "Calle Inca Roca - Cusco - Peru.jpg"
+   ]
+  },
+  {
+   "street": "Inka Roq'a",
+   "from": [
+    284.9,
+    -14.1
+   ],
+   "to": [
+    322,
+    8
+   ],
+   "rise": -1.94,
+   "error": 1.08,
+   "photos": [
+    "Calle Inca Roca - Cusco - Peru.jpg"
+   ]
+  },
+  {
+   "street": "Inka Roq'a",
+   "from": [
+    287.2,
+    -5
+   ],
+   "to": [
+    306,
+    6
+   ],
+   "rise": -1.09,
+   "error": 0.54,
+   "photos": [
+    "Cusco DSCF1312.jpg"
+   ]
+  },
+  {
+   "street": "Inka Roq'a",
+   "from": [
+    305.5,
+    5.5
+   ],
+   "to": [
+    311,
+    8.6
+   ],
+   "rise": -0.18,
+   "error": 0.13,
+   "photos": [
+    "Detail of a street in Cusco - Peru, 2023.jpg"
+   ]
+  },
+  {
+   "street": "Santa Catalina Angosta",
+   "from": [
+    124.1,
+    -88.7
+   ],
+   "to": [
+    138.7,
+    -107.8
+   ],
+   "rise": 0.07,
+   "error": 0.24,
+   "photos": [
+    "Calle Santa Catalina Angosta, identidad del paisaje urbano.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Santa Catalina",
+   "from": [
+    171.5,
+    -133.5
+   ],
+   "to": [
+    181.5,
+    -149
+   ],
+   "rise": -0.53,
+   "error": 0.22,
+   "photos": [
+    "Plazoleta Santa Catalina, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    112,
+    -46
+   ],
+   "to": [
+    122,
+    -37
+   ],
+   "rise": 0.87,
+   "error": 0.34,
+   "photos": [
+    "Cusco - panoramio (8).jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    126.6,
+    -43
+   ],
+   "to": [
+    133.6,
+    -39.9
+   ],
+   "rise": 0.11,
+   "error": 0.12,
+   "photos": [
+    "Muro litico de calle Triunfo, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    149.5,
+    -29.6
+   ],
+   "to": [
+    153,
+    -27.6
+   ],
+   "rise": 0.17,
+   "error": 0.12,
+   "photos": [
+    "Calle Triunfo N° 338 (detalle 03), Nucleo Historico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    150,
+    -29.4
+   ],
+   "to": [
+    164.5,
+    -21.2
+   ],
+   "rise": 0.92,
+   "error": 0.2,
+   "photos": [
+    "Calle Triunfo N° 338, nucleo historico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    161.3,
+    -22.7
+   ],
+   "to": [
+    164.9,
+    -20.9
+   ],
+   "rise": 0.23,
+   "error": 0.12,
+   "photos": [
+    "Calle Triunfo N° 338 (detalle 02), Nucleo Historico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    173.5,
+    -16.7
+   ],
+   "to": [
+    180.4,
+    -13
+   ],
+   "rise": 0.33,
+   "error": 0.12,
+   "photos": [
+    "Portada y Balcón en Calle Triunfo Cusco Peru 65.jpg"
+   ]
+  },
+  {
+   "street": "Calle Triunfo",
+   "from": [
+    185,
+    -10
+   ],
+   "to": [
+    212,
+    4
+   ],
+   "rise": 0.46,
+   "error": 0.91,
+   "photos": [
+    "Calle Triunfo - Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    253,
+    26
+   ],
+   "to": [
+    278,
+    40
+   ],
+   "rise": -1.58,
+   "error": 0.43,
+   "photos": [
+    "Calle hatunrumiyoq, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Hatunrumiyoc",
+   "from": [
+    280.1,
+    41.3
+   ],
+   "to": [
+    292,
+    48
+   ],
+   "rise": -0.68,
+   "error": 0.41,
+   "photos": [
+    "Calle Hatu Rumiyoq del Centro Histórico, Cusco 2026 01.jpg"
+   ]
+  },
+  {
+   "street": "Herrajes",
+   "from": [
+    237.3,
+    16.9
+   ],
+   "to": [
+    243,
+    6.4
+   ],
+   "rise": -0.78,
+   "error": 0.3,
+   "photos": [
+    "Altstadt Cusco Peru 64.jpg"
+   ]
+  },
+  {
+   "street": "Inka Roq'a",
+   "from": [
+    258.5,
+    -21.4
+   ],
+   "to": [
+    287,
+    -5
+   ],
+   "rise": -0.49,
+   "error": 0.82,
+   "photos": [
+    "Calle Inca Roca 01.jpg"
+   ]
+  },
+  {
+   "street": "Inka Roq'a",
+   "from": [
+    287,
+    -5
+   ],
+   "to": [
+    317,
+    12
+   ],
+   "rise": -1.72,
+   "error": 1.03,
+   "photos": [
+    "Calle Inca Roca - Cusco - Peru.jpg"
+   ]
+  },
+  {
+   "street": "Santa Catalina Angosta",
+   "from": [
+    124.1,
+    -88.7
+   ],
+   "to": [
+    138.7,
+    -107.8
+   ],
+   "rise": -0.53,
+   "error": 0.22,
+   "photos": [
+    "Calle Santa Catalina Angosta, identidad del paisaje urbano.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Santa Catalina",
+   "from": [
+    174,
+    -122
+   ],
+   "to": [
+    193,
+    -152
+   ],
+   "rise": -0.71,
+   "error": 0.46,
+   "photos": [
+    "Plazoleta Santa Catalina, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    2,
+    -169
+   ],
+   "to": [
+    25.8,
+    -198.9
+   ],
+   "rise": -1.83,
+   "error": 0.38,
+   "photos": [
+    "El Sol Avenue, Cusco.jpg",
+    "Casona de la avenida el Sol, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    36,
+    -207
+   ],
+   "to": [
+    45,
+    -217
+   ],
+   "rise": -0.61,
+   "error": 0.13,
+   "photos": [
+    "Casona de la avenida el Sol, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    52,
+    -227
+   ],
+   "to": [
+    61,
+    -237
+   ],
+   "rise": -0.35,
+   "error": 0.12,
+   "photos": [
+    "Casona de la avenida el Sol, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    25,
+    -224
+   ],
+   "to": [
+    17.7,
+    -215
+   ],
+   "rise": 0.44,
+   "error": 0.12,
+   "photos": [
+    "Fachada Colegio la Merced, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    45.5,
+    -250.5
+   ],
+   "to": [
+    28.5,
+    -228
+   ],
+   "rise": 1.02,
+   "error": 0.17,
+   "photos": [
+    "CALLE ALMAGRO 122 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    97.6,
+    -279
+   ],
+   "to": [
+    112,
+    -296.5
+   ],
+   "rise": -0.79,
+   "error": 0.2,
+   "photos": [
+    "Fachada del palacio de justicia de Cusco 01.jpg",
+    "Fachada del Palacio de Justicia Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Almagro",
+   "from": [
+    15.5,
+    -278.5
+   ],
+   "to": [
+    45.5,
+    -251
+   ],
+   "rise": -1.3,
+   "error": 0.28,
+   "photos": [
+    "Fachada Colegio la Merced, Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    84,
+    -108
+   ],
+   "to": [
+    96,
+    -124
+   ],
+   "rise": -0.44,
+   "error": 0.24,
+   "photos": [
+    "Strato Loreto (Kusko) 03.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    97,
+    -125
+   ],
+   "to": [
+    106,
+    -138.5
+   ],
+   "rise": -0.26,
+   "error": 0.13,
+   "photos": [
+    "Calle Loreto N° 125 (fachada), núcleo histórico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    106,
+    -138.5
+   ],
+   "to": [
+    116,
+    -153.7
+   ],
+   "rise": -0.47,
+   "error": 0.18,
+   "photos": [
+    "Calle Loreto N° 125 (fachada), núcleo histórico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    118,
+    -172
+   ],
+   "to": [
+    158,
+    -239
+   ],
+   "rise": -2.18,
+   "error": 0.78,
+   "photos": [
+    "Cusco city and its detail parts 07.jpg",
+    "Calle Loreto 03.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    137,
+    -204
+   ],
+   "to": [
+    158.5,
+    -238.7
+   ],
+   "rise": -1.63,
+   "error": 0.49,
+   "photos": [
+    "Altstadt Cusco Peru 73.jpg"
+   ]
+  },
+  {
+   "street": "Calle Arequipa",
+   "from": [
+    217.7,
+    -225.5
+   ],
+   "to": [
+    201.3,
+    -198.9
+   ],
+   "rise": 1.31,
+   "error": 0.37,
+   "photos": [
+    "Calle Arequipa Nº 250 (Perfil 02) - Núcleo Histórico.jpg",
+    "Calle Arequipa Nº 250 - Núcleo Histórico.jpg",
+    "Calle Arequipa Nº 250, Núcleo Histórico (fachada).jpg"
+   ]
+  },
+  {
+   "street": "Calle Arequipa",
+   "from": [
+    231,
+    -247
+   ],
+   "to": [
+    218,
+    -226
+   ],
+   "rise": 0.12,
+   "error": 0.42,
+   "photos": [
+    "Interesting part of the city center of Cusco 20.jpg"
+   ]
+  },
+  {
+   "street": "Calle Mantas",
+   "from": [
+    -36.4,
+    -173.1
+   ],
+   "to": [
+    -46.4,
+    -180.8
+   ],
+   "rise": 0.43,
+   "error": 0.16,
+   "photos": [
+    "Calle-Mantas-Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Mantas",
+   "from": [
+    -40.1,
+    -163.7
+   ],
+   "to": [
+    -60.9,
+    -178.9
+   ],
+   "rise": 0.75,
+   "error": 0.36,
+   "photos": [
+    "Calle-Mantas-Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    -16,
+    -166
+   ],
+   "to": [
+    -5,
+    -180
+   ],
+   "rise": -0.78,
+   "error": 0.21,
+   "photos": [
+    "El Sol Avenue, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    8,
+    -177
+   ],
+   "to": [
+    32,
+    -206.7
+   ],
+   "rise": -1.72,
+   "error": 0.31,
+   "photos": [
+    "El Sol Avenue, Cusco.jpg",
+    "Casona de la avenida el Sol, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    35.3,
+    -206.4
+   ],
+   "to": [
+    45,
+    -217
+   ],
+   "rise": -0.66,
+   "error": 0.12,
+   "photos": [
+    "Casona de la avenida el Sol, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    55,
+    -230
+   ],
+   "to": [
+    61.2,
+    -237
+   ],
+   "rise": -0.21,
+   "error": 0.12,
+   "photos": [
+    "Casona de la avenida el Sol, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    24,
+    -223
+   ],
+   "to": [
+    15,
+    -212
+   ],
+   "rise": 0.74,
+   "error": 0.12,
+   "photos": [
+    "Fachada Colegio la Merced, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    45.8,
+    -250.9
+   ],
+   "to": [
+    36,
+    -238
+   ],
+   "rise": 0.78,
+   "error": 0.16,
+   "photos": [
+    "CALLE ALMAGRO 122 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    78,
+    -252
+   ],
+   "to": [
+    95,
+    -272
+   ],
+   "rise": -1.1,
+   "error": 0.18,
+   "photos": [
+    "Fachada del palacio de justicia de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Avenida El Sol",
+   "from": [
+    99,
+    -275
+   ],
+   "to": [
+    117,
+    -295
+   ],
+   "rise": -0.97,
+   "error": 0.27,
+   "photos": [
+    "Fachada del palacio de justicia de Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Calle Almagro",
+   "from": [
+    20,
+    -274
+   ],
+   "to": [
+    31.3,
+    -264.2
+   ],
+   "rise": -0.63,
+   "error": 0.12,
+   "photos": [
+    "Fachada Colegio la Merced, Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Calle Almagro",
+   "from": [
+    31.3,
+    -264.2
+   ],
+   "to": [
+    45,
+    -251.5
+   ],
+   "rise": -0.71,
+   "error": 0.13,
+   "photos": [
+    "Fachada Colegio la Merced, Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -22,
+    -151
+   ],
+   "to": [
+    -4,
+    -138
+   ],
+   "rise": 0.67,
+   "error": 0.27,
+   "photos": [
+    "Calle Mantas, continuidad histórica y comercial.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -26.6,
+    -165.7
+   ],
+   "to": [
+    -36.4,
+    -173.1
+   ],
+   "rise": 0.79,
+   "error": 0.17,
+   "photos": [
+    "Calle Mantas - Cuzco.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -51,
+    -178
+   ],
+   "to": [
+    -61,
+    -184
+   ],
+   "rise": 0.58,
+   "error": 0.23,
+   "photos": [
+    "Qhaswa Raymi 2025, Carnavales Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    87.3,
+    -110.8
+   ],
+   "to": [
+    95.5,
+    -122.7
+   ],
+   "rise": -0.51,
+   "error": 0.13,
+   "photos": [
+    "Calle Loreto N° 125 (fachada), núcleo histórico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    84,
+    -123
+   ],
+   "to": [
+    77,
+    -112
+   ],
+   "rise": 0.34,
+   "error": 0.12,
+   "photos": [
+    "Calle loreto, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    143,
+    -213
+   ],
+   "to": [
+    139,
+    -207
+   ],
+   "rise": 0.14,
+   "error": 0.13,
+   "photos": [
+    "Calle Loreto 04.jpg"
+   ]
+  },
+  {
+   "street": "Calle Loreto",
+   "from": [
+    125,
+    -180
+   ],
+   "to": [
+    155,
+    -230
+   ],
+   "rise": -2.04,
+   "error": 0.87,
+   "photos": [
+    "Altstadt Cusco Peru 73.jpg"
+   ]
+  },
+  {
+   "street": "Calle Arequipa",
+   "from": [
+    217.7,
+    -225.5
+   ],
+   "to": [
+    201.3,
+    -198.9
+   ],
+   "rise": 0.78,
+   "error": 0.31,
+   "photos": [
+    "Calle Arequipa Nº 250 - Núcleo Histórico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Arequipa",
+   "from": [
+    217.7,
+    -225.5
+   ],
+   "to": [
+    201.3,
+    -198.9
+   ],
+   "rise": 1.31,
+   "error": 0.37,
+   "photos": [
+    "Calle Arequipa Nº 250, Núcleo Histórico (fachada).jpg"
+   ]
+  },
+  {
+   "street": "Calle Arequipa",
+   "from": [
+    217.7,
+    -225.5
+   ],
+   "to": [
+    209,
+    -211.5
+   ],
+   "rise": 0.54,
+   "error": 0.28,
+   "photos": [
+    "Calle Arequipa Nº 250 (Perfil 02) - Núcleo Histórico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Arequipa",
+   "from": [
+    214,
+    -214
+   ],
+   "to": [
+    229,
+    -240
+   ],
+   "rise": -1.02,
+   "error": 0.36,
+   "photos": [
+    "Calle Arequipa (Cusco).jpg"
+   ]
+  },
+  {
+   "street": "Heladeros",
+   "from": [
+    -169.5,
+    -150.4
+   ],
+   "to": [
+    -174.3,
+    -142.8
+   ],
+   "rise": 0.32,
+   "error": 0.12,
+   "photos": [
+    "Museo de la Casa Garcilaso, Cusco 01.jpg",
+    "CALLE HELADEROS - GARCILAZO \"NUCLEO HISTORICO\" 01.jpg",
+    "Casa Garcilaso.jpg"
+   ]
+  },
+  {
+   "street": "Heladeros",
+   "from": [
+    -141.6,
+    -196.1
+   ],
+   "to": [
+    -149.5,
+    -182.3
+   ],
+   "rise": 0.05,
+   "error": 0.19,
+   "photos": [
+    "Casa Ardiles, Núcleo Histórico (fachada).jpg",
+    "Casa Ardiles N.º 129 (detalle 02) - Núcleo Histórico.jpg"
+   ]
+  },
+  {
+   "street": "Calle Garcilaso",
+   "from": [
+    -176.2,
+    -141.6
+   ],
+   "to": [
+    -187.4,
+    -148.2
+   ],
+   "rise": 1.4,
+   "error": 0.22,
+   "photos": [
+    "CALLE HELADEROS - GARCILAZO \"NUCLEO HISTORICO\" 01.jpg",
+    "Casa Garcilaso.jpg",
+    "Museo de la Casa Garcilaso, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Calle Garcilaso",
+   "from": [
+    -186.2,
+    -147.5
+   ],
+   "to": [
+    -194.7,
+    -152.5
+   ],
+   "rise": 0.71,
+   "error": 0.12,
+   "photos": [
+    "Cusco DSCF1199.jpg"
+   ]
+  },
+  {
+   "street": "Plaza Regocijo",
+   "from": [
+    -125.7,
+    -118.3
+   ],
+   "to": [
+    -153,
+    -135.7
+   ],
+   "rise": 0.74,
+   "error": 0.16,
+   "photos": [
+    "Antiguo Hotel Cusco 02.jpg",
+    "Antiguo Hotel Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Espinar",
+   "from": [
+    -121.4,
+    -194.4
+   ],
+   "to": [
+    -102,
+    -183
+   ],
+   "rise": -0.86,
+   "error": 0.14,
+   "photos": [
+    "Fachada del Hotel Cusco.jpg",
+    "Plazoleta Espinar, Cusco 01.jpg",
+    "Antiguo Hotel Cusco Plazoleta Espinar, Cusco 05.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Espinar",
+   "from": [
+    -102,
+    -183
+   ],
+   "to": [
+    -95.3,
+    -179.2
+   ],
+   "rise": -0.18,
+   "error": 0.12,
+   "photos": [
+    "Fachada del Hotel Cusco.jpg",
+    "Plazoleta Espinar, Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -60.3,
+    -190.5
+   ],
+   "to": [
+    -74.5,
+    -199
+   ],
+   "rise": 0.68,
+   "error": 0.13,
+   "photos": [
+    "Iglesia de la Merced, Cusco 01.jpg",
+    "Iglesia de la Merced, Cusco 02.jpg",
+    "Plaza espinar y templo de la merced, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -55.6,
+    -187.7
+   ],
+   "to": [
+    -65,
+    -193.4
+   ],
+   "rise": 0.6,
+   "error": 0.19,
+   "photos": [
+    "Iglesia de la Merced, Cusco 01.jpg",
+    "Iglesia de la Merced, Cusco 02.jpg",
+    "Plaza espinar y templo de la merced, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -26.5,
+    -165.5
+   ],
+   "to": [
+    -36.4,
+    -173.1
+   ],
+   "rise": 0.46,
+   "error": 0.12,
+   "photos": [
+    "Calle Mantas - Cuzco.jpg"
+   ]
+  },
+  {
+   "street": "Marqués",
+   "from": [
+    -120.4,
+    -234.5
+   ],
+   "to": [
+    -134.4,
+    -244
+   ],
+   "rise": 0.76,
+   "error": 0.14,
+   "photos": [
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 01.jpg",
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 02.jpg"
+   ]
+  },
+  {
+   "street": "Marqués",
+   "from": [
+    -134.4,
+    -244
+   ],
+   "to": [
+    -152,
+    -256
+   ],
+   "rise": 1.09,
+   "error": 0.28,
+   "photos": [
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Marqués",
+   "from": [
+    -181,
+    -272.1
+   ],
+   "to": [
+    -189.4,
+    -277.1
+   ],
+   "rise": 0.44,
+   "error": 0.2,
+   "photos": [
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Marqués 263",
+   "from": [
+    -189.4,
+    -277.1
+   ],
+   "to": [
+    -216,
+    -293
+   ],
+   "rise": 1.64,
+   "error": 0.37,
+   "photos": [
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 03.jpg",
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 01.jpg",
+    "Fachada de la Universidad Nacional Diego Quispe Tito 04.jpg"
+   ]
+  },
+  {
+   "street": "San Bernardo",
+   "from": [
+    -111,
+    -236.4
+   ],
+   "to": [
+    -120.4,
+    -234.5
+   ],
+   "rise": 0.39,
+   "error": 0.14,
+   "photos": [
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "San Bernardo",
+   "from": [
+    -80.8,
+    -276.4
+   ],
+   "to": [
+    -98.5,
+    -252.9
+   ],
+   "rise": 0.53,
+   "error": 0.44,
+   "photos": [
+    "Ingreso al templo de San Bernardo, Cusco.jpg",
+    "Casa de la cultura de Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Santa Teresa",
+   "from": [
+    -267.5,
+    52
+   ],
+   "to": [
+    -257.5,
+    31.9
+   ],
+   "rise": -1.23,
+   "error": 0.2,
+   "photos": [
+    "Fachada Sunat Cusco 01.jpg",
+    "Fachada Sunat Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Santa Teresa",
+   "from": [
+    -257.5,
+    31.9
+   ],
+   "to": [
+    -252.6,
+    24.8
+   ],
+   "rise": -0.6,
+   "error": 0.26,
+   "photos": [
+    "Fachada Sunat Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Siete Cuartones",
+   "from": [
+    -284,
+    81
+   ],
+   "to": [
+    -270,
+    57
+   ],
+   "rise": -2.03,
+   "error": 0.44,
+   "photos": [
+    "Iglesia de Santa Teresa 02.jpg"
+   ]
+  },
+  {
+   "street": "Plaza Regocijo",
+   "from": [
+    -198.2,
+    -60.2
+   ],
+   "to": [
+    -148.3,
+    -44.7
+   ],
+   "rise": -1.67,
+   "error": 0.42,
+   "photos": [
+    "Fiestas patrias Cusco 2023 011.jpg"
+   ]
+  },
+  {
+   "street": "Calle del Medio",
+   "from": [
+    -63.1,
+    -73.6
+   ],
+   "to": [
+    -77.5,
+    -83.8
+   ],
+   "rise": 0.44,
+   "error": 0.39,
+   "photos": [
+    "Calle del Medio N.º 109 (detalle 08) - Núcleo Histórico.jpg",
+    "Calle del Medio N.º 109 (fachada 02) - Núcleo Histórico.jpg",
+    "Calle del Medio N.º 109 (Perfil) - Núcleo Histórico.jpg",
+    "Calle del Medio N° 109, Núcleo Histórico (fachada).jpg"
+   ]
+  },
+  {
+   "street": "Plaza San Francisco",
+   "from": [
+    -217.5,
+    -294.5
+   ],
+   "to": [
+    -203,
+    -319
+   ],
+   "rise": -0.88,
+   "error": 0.43,
+   "photos": [
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 04.jpg"
+   ]
+  },
+  {
+   "street": "Heladeros",
+   "from": [
+    -168.1,
+    -152.7
+   ],
+   "to": [
+    -174.4,
+    -142.7
+   ],
+   "rise": 0.4,
+   "error": 0.12,
+   "photos": [
+    "Casa Garcilaso.jpg",
+    "CALLE HELADEROS - GARCILAZO \"NUCLEO HISTORICO\" 01.jpg",
+    "Museo de la Casa Garcilaso, Cusco 01.jpg",
+    "Museo de la Casa Garcilaso, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Heladeros",
+   "from": [
+    -158,
+    -169
+   ],
+   "to": [
+    -168,
+    -153
+   ],
+   "rise": 0.74,
+   "error": 0.25,
+   "photos": [
+    "Museo de la Casa Garcilaso, Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Heladeros",
+   "from": [
+    -142.1,
+    -195.3
+   ],
+   "to": [
+    -149.5,
+    -182.3
+   ],
+   "rise": 0.22,
+   "error": 0.22,
+   "photos": [
+    "Casa Ardiles, Núcleo Histórico (fachada).jpg"
+   ]
+  },
+  {
+   "street": "Heladeros",
+   "from": [
+    -141.3,
+    -196.6
+   ],
+   "to": [
+    -143.6,
+    -192.6
+   ],
+   "rise": 0.0,
+   "error": 0.12,
+   "photos": [
+    "Casa Ardiles N.º 129 (detalle 02) - Núcleo Histórico.jpg"
+   ]
+  },
+  {
+   "street": "Garcilaso",
+   "from": [
+    -176,
+    -141.4
+   ],
+   "to": [
+    -189,
+    -149.1
+   ],
+   "rise": 0.91,
+   "error": 0.3,
+   "photos": [
+    "Museo de la Casa Garcilaso, Cusco 02.jpg",
+    "Casa Garcilaso.jpg",
+    "CALLE HELADEROS - GARCILAZO \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Garcilaso",
+   "from": [
+    -187.5,
+    -148.3
+   ],
+   "to": [
+    -199,
+    -155
+   ],
+   "rise": 0.8,
+   "error": 0.2,
+   "photos": [
+    "Cusco DSCF1199.jpg"
+   ]
+  },
+  {
+   "street": "Marques",
+   "from": [
+    -121,
+    -235
+   ],
+   "to": [
+    -137,
+    -245.7
+   ],
+   "rise": 1.31,
+   "error": 0.33,
+   "photos": [
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 02.jpg",
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Marques",
+   "from": [
+    -137,
+    -245.7
+   ],
+   "to": [
+    -160.9,
+    -260.1
+   ],
+   "rise": 2.09,
+   "error": 0.61,
+   "photos": [
+    "CALLE MARQUEZ - SAN BERNARDO 215 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "Marques",
+   "from": [
+    -183.8,
+    -273.7
+   ],
+   "to": [
+    -189.4,
+    -277.1
+   ],
+   "rise": 0.31,
+   "error": 0.12,
+   "photos": [
+    "Fachada de la Universidad Nacional Diego Quispe Tito 03.jpg",
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 02.jpg"
+   ]
+  },
+  {
+   "street": "Marques",
+   "from": [
+    -189.4,
+    -277.1
+   ],
+   "to": [
+    -217,
+    -293.5
+   ],
+   "rise": 2.34,
+   "error": 0.42,
+   "photos": [
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 03.jpg",
+    "CALLE MARQUEZ 263 \"NUCLEO HISTORICO\" 01.jpg"
+   ]
+  },
+  {
+   "street": "San Bernardo",
+   "from": [
+    -83,
+    -273.5
+   ],
+   "to": [
+    -87.5,
+    -267.5
+   ],
+   "rise": 0.12,
+   "error": 0.12,
+   "photos": [
+    "Ingreso al templo de San Bernardo, Cusco.jpg"
+   ]
+  },
+  {
+   "street": "San Bernardo",
+   "from": [
+    -91,
+    -263
+   ],
+   "to": [
+    -94,
+    -259
+   ],
+   "rise": -0.05,
+   "error": 0.12,
+   "photos": [
+    "Casa de la cultura de Cusco.jpg"
+   ]
+  },
+  {
+   "street": "San Bernardo",
+   "from": [
+    -94,
+    -259
+   ],
+   "to": [
+    -97,
+    -255
+   ],
+   "rise": 0.0,
+   "error": 0.12,
+   "photos": [
+    "Casa de la cultura de Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Plaza Regocijo",
+   "from": [
+    -125.5,
+    -118.2
+   ],
+   "to": [
+    -155.7,
+    -137.5
+   ],
+   "rise": 0.72,
+   "error": 0.22,
+   "photos": [
+    "Antiguo Hotel Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Plaza Regocijo",
+   "from": [
+    -125.5,
+    -118.2
+   ],
+   "to": [
+    -137.4,
+    -125.8
+   ],
+   "rise": 0.14,
+   "error": 0.12,
+   "photos": [
+    "Antiguo Hotel Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Plaza Regocijo",
+   "from": [
+    -137.4,
+    -125.8
+   ],
+   "to": [
+    -155.7,
+    -137.5
+   ],
+   "rise": 0.59,
+   "error": 0.17,
+   "photos": [
+    "Antiguo Hotel Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Espinar",
+   "from": [
+    -122.2,
+    -194.9
+   ],
+   "to": [
+    -94.2,
+    -178.5
+   ],
+   "rise": -1.23,
+   "error": 0.19,
+   "photos": [
+    "Fachada del Hotel Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Espinar",
+   "from": [
+    -122.2,
+    -194.9
+   ],
+   "to": [
+    -117.5,
+    -192.2
+   ],
+   "rise": -0.23,
+   "error": 0.12,
+   "photos": [
+    "Fachada del Hotel Cusco.jpg"
+   ]
+  },
+  {
+   "street": "Plazoleta Espinar",
+   "from": [
+    -114.4,
+    -190.3
+   ],
+   "to": [
+    -102.1,
+    -183.1
+   ],
+   "rise": -0.54,
+   "error": 0.13,
+   "photos": [
+    "Antiguo Hotel Cusco Plazoleta Espinar, Cusco 05.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -62,
+    -191.5
+   ],
+   "to": [
+    -77,
+    -200.5
+   ],
+   "rise": 0.61,
+   "error": 0.19,
+   "photos": [
+    "Iglesia de la Merced, Cusco 01.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -26.5,
+    -165.5
+   ],
+   "to": [
+    -36.4,
+    -173.1
+   ],
+   "rise": 0.44,
+   "error": 0.15,
+   "photos": [
+    "Calle Mantas - Cuzco.jpg"
+   ]
+  },
+  {
+   "street": "Mantas",
+   "from": [
+    -41,
+    -164.4
+   ],
+   "to": [
+    -58,
+    -176.8
+   ],
+   "rise": 0.84,
+   "error": 0.42,
+   "photos": [
+    "Calle Mantas - Cuzco.jpg"
+   ]
+  },
+  {
+   "street": "Calle del Medio",
+   "from": [
+    -72.4,
+    -79.5
+   ],
+   "to": [
+    -84.5,
+    -88.7
+   ],
+   "rise": 0.46,
+   "error": 0.2,
+   "photos": [
+    "Calle del Medio N° 109, Núcleo Histórico (fachada).jpg",
+    "Calle del Medio N.º 109 (fachada 02) - Núcleo Histórico.jpg"
+   ]
+  },
+  {
+   "street": "Plaza Regocijo",
+   "from": [
+    -150.5,
+    -45.2
+   ],
+   "to": [
+    -196,
+    -59.7
+   ],
+   "rise": 1.19,
+   "error": 0.43,
+   "photos": [
+    "Fiestas patrias Cusco 2023 011.jpg"
+   ]
+  },
+  {
+   "street": "Santa Teresa",
+   "from": [
+    -252.6,
+    24.8
+   ],
+   "to": [
+    -267.5,
+    52
+   ],
+   "rise": 1.58,
+   "error": 0.34,
+   "photos": [
+    "Fachada Sunat Cusco 01.jpg",
+    "Fachada Sunat Cusco 02.jpg"
+   ]
+  },
+  {
+   "street": "Siete Cuartones",
+   "from": [
+    -280.4,
+    81.7
+   ],
+   "to": [
+    -292.5,
+    72.8
+   ],
+   "rise": 1.13,
+   "error": 0.18,
+   "photos": [
+    "Igreja de Santa Teresa, Cidade de Cusco, Peru - panoramio.jpg"
+   ]
+  }
+ ],
+ "level": [
+    {"what": "terrace in front of the Colegio San Francisco de Borja", "points": [[5, 76], [12, 79], [18, 82], [24.5, 85.5], [31, 88.6]]},
+    {"what": "square in front of San Cristóbal", "points": [[-138.8, 301.2], [-141.4, 306.6], [-144.0, 312.0], [-146.6, 317.4], [-149.2, 322.8], [-143.4, 325.6], [-140.7, 320.2], [-138.1, 314.8], [-135.5, 309.4], [-132.9, 304.0], [-125.7, 307.5], [-128.3, 312.9], [-130.9, 318.3], [-133.5, 323.7], [-136.2, 329.1], [-127.2, 333.4], [-124.5, 328.0], [-121.9, 322.6], [-119.3, 317.2], [-116.7, 311.8]]}
+  ]
+}

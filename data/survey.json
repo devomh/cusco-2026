@@ -1,0 +1,783 @@
+{
+ "about": "Read from the dimensioned drawings, not the text beside them. Metres along each facade, left to right as seen from the street; left/mid/right are eave heights above the ground at that point. scaled = measured off the drawing, not dimensioned.",
+ "sectors": [
+  {
+   "sector": "Portal de Comercio",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 8,
+   "line": [
+    [
+     -1.8,
+     -135.7
+    ],
+    [
+     -61.4,
+     -71.1
+    ]
+   ],
+   "length": 84.99,
+   "rise": 3.94,
+   "depth": 14,
+   "units": [
+    {
+     "unit": "5.07",
+     "from": 0,
+     "to": 12.3,
+     "left": 10.16,
+     "mid": 9.9,
+     "right": 9.54,
+     "page": 47,
+     "front": {
+      "depth": 3,
+      "left": 8.4
+     }
+    },
+    {
+     "unit": "5.06",
+     "from": 12.3,
+     "to": 23.3,
+     "left": 7.28,
+     "mid": 6.94,
+     "right": 6.62,
+     "page": 46
+    },
+    {
+     "unit": "5.05",
+     "from": 23.3,
+     "to": 33.5,
+     "left": 7.07,
+     "mid": 6.91,
+     "right": 6.74,
+     "page": 46
+    },
+    {
+     "unit": "5.04",
+     "from": 33.5,
+     "to": 44.2,
+     "left": 8.97,
+     "mid": 8.77,
+     "right": 8.57,
+     "page": 46,
+     "front": {
+      "depth": 3,
+      "left": 6.7
+     }
+    },
+    {
+     "unit": "5.03",
+     "from": 44.2,
+     "to": 51.3,
+     "left": 6.39,
+     "mid": 6.25,
+     "right": 6.19,
+     "page": 46
+    },
+    {
+     "unit": "5.02",
+     "from": 51.3,
+     "to": 67.8,
+     "left": 6.94,
+     "mid": 6.65,
+     "right": 6.35,
+     "page": 45,
+     "note": "Text says 26.65; the drawing says 6.65."
+    },
+    {
+     "unit": "5.01",
+     "from": 67.8,
+     "to": 84.99,
+     "left": 6.81,
+     "mid": 6.42,
+     "right": 5.77,
+     "page": 45
+    }
+   ]
+  },
+  {
+   "sector": "Portal de Confituría",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 8,
+   "line": [
+    [
+     -65.2,
+     -65.5
+    ],
+    [
+     -100.9,
+     -28.6
+    ]
+   ],
+   "length": 51.88,
+   "rise": 1.12,
+   "depth": 14,
+   "units": [
+    {
+     "unit": "6.04",
+     "from": 0,
+     "to": 19.3,
+     "left": 6.96,
+     "mid": 6.64,
+     "right": 6.28,
+     "page": 49
+    },
+    {
+     "unit": "6.03",
+     "from": 19.3,
+     "to": 24.7,
+     "left": 7.72,
+     "mid": 7.61,
+     "right": 7.51,
+     "page": 48
+    },
+    {
+     "unit": "6.02",
+     "from": 24.7,
+     "to": 46.2,
+     "left": 6.92,
+     "mid": 6.8,
+     "right": 6.7,
+     "page": 48
+    },
+    {
+     "unit": "6.01",
+     "from": 46.2,
+     "to": 51.88,
+     "left": 7.41,
+     "mid": 7.41,
+     "right": 7.46,
+     "page": 48
+    }
+   ]
+  },
+  {
+   "sector": "Portal de Panes",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 9,
+   "line": [
+    [
+     -97.5,
+     -22.6
+    ],
+    [
+     -43.2,
+     36.0
+    ]
+   ],
+   "length": 79.28,
+   "rise": 2.82,
+   "depth": 14,
+   "units": [
+    {
+     "unit": "7.01a",
+     "from": 0,
+     "to": 17.2,
+     "left": 11.5,
+     "mid": null,
+     "right": null,
+     "page": 50,
+     "front": {
+      "depth": 3,
+      "left": 8.55
+     }
+    },
+    {
+     "unit": "7.01b",
+     "from": 17.2,
+     "to": 33.7,
+     "left": 7.6,
+     "mid": null,
+     "right": 7.24,
+     "page": 50
+    },
+    {
+     "unit": "7.02",
+     "from": 33.7,
+     "to": 41.6,
+     "left": 7.24,
+     "mid": 7.15,
+     "right": 7.05,
+     "page": 50
+    },
+    {
+     "unit": "7.03",
+     "from": 41.6,
+     "to": 50.1,
+     "left": 7.6,
+     "mid": 7.48,
+     "right": 7.27,
+     "page": 50
+    },
+    {
+     "unit": "7.04",
+     "from": 50.1,
+     "to": 56.2,
+     "left": 7.27,
+     "mid": 7.17,
+     "right": 7.06,
+     "page": 51
+    },
+    {
+     "unit": "7.05",
+     "from": 56.2,
+     "to": 62.7,
+     "left": 7.28,
+     "mid": 7.16,
+     "right": 7.04,
+     "page": 51
+    },
+    {
+     "unit": "7.06",
+     "from": 62.7,
+     "to": 79.28,
+     "left": 7.04,
+     "mid": 6.73,
+     "right": 6.43,
+     "page": 51,
+     "note": "Text gives 4.40/4.72/4.63; the drawing gives these."
+    }
+   ]
+  },
+  {
+   "sector": "Portal de Harinas",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 9,
+   "line": [
+    [
+     -40.0,
+     39.4
+    ],
+    [
+     -20.2,
+     58.8
+    ]
+   ],
+   "length": 28.24,
+   "rise": 2.56,
+   "depth": 14,
+   "units": [
+    {
+     "unit": "8.02",
+     "from": 0,
+     "to": 16.4,
+     "left": 7.47,
+     "mid": 7.09,
+     "right": 6.66,
+     "page": 53
+    },
+    {
+     "unit": "8.01",
+     "from": 16.4,
+     "to": 28.24,
+     "left": 7.65,
+     "mid": 6.58,
+     "right": 5.9,
+     "page": 52,
+     "note": "Text says 5.90 on both sides; the drawing says 7.65 on the left."
+    }
+   ]
+  },
+  {
+   "sector": "Portal de Carnes",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 9,
+   "line": [
+    [
+     -26.2,
+     50.0
+    ],
+    [
+     25.5,
+     15.1
+    ]
+   ],
+   "length": 62.32,
+   "rise": 0,
+   "depth": 16,
+   "floor": {
+    "from_scan": true,
+    "front": -0.8,
+    "ramp": 2.5,
+    "from": 10.5,
+    "to": 62
+   },
+   "units": [
+    {
+     "unit": "9.01",
+     "from": 9.9,
+     "to": 24.9,
+     "left": 7.35,
+     "mid": 7.3,
+     "right": 7.56,
+     "page": 54
+    },
+    {
+     "unit": "9.02",
+     "from": 24.9,
+     "to": 39.1,
+     "left": 6.73,
+     "mid": 6.8,
+     "right": 6.87,
+     "page": 54
+    },
+    {
+     "unit": "9.03",
+     "from": 39.1,
+     "to": 50.7,
+     "left": 7.05,
+     "mid": 7.01,
+     "right": 6.98,
+     "page": 54
+    },
+    {
+     "unit": "9.04",
+     "from": 50.7,
+     "to": 62.32,
+     "left": 6.85,
+     "mid": 6.82,
+     "right": 6.88,
+     "page": 55
+    }
+   ],
+   "line_note": "From the drone scan: OpenStreetMap draws this front about 7 m too far back.",
+   "on_scan": true,
+   "units_note": "The unroofed front drawn from 0 to 9.9 m is further up Calle Suecia, seen in the background: the scan and OpenStreetMap both show open street there."
+  },
+  {
+   "sector": "Atrio de la Catedral",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 6,
+   "line": [
+    [
+     27.8,
+     14.1
+    ],
+    [
+     91.1,
+     -61.9
+    ]
+   ],
+   "length": 98.95,
+   "rise": -1.24,
+   "depth": 80,
+   "floor": {
+    "from_scan": true
+   },
+   "units": [
+    {
+     "unit": "1.01 crown",
+     "from": 3.9,
+     "to": 7.3,
+     "left": 7.35,
+     "mid": 7.35,
+     "right": 7.35,
+     "page": 37,
+     "building": 1308690752,
+     "depth": 12
+    },
+    {
+     "unit": "1.01",
+     "from": 2.3,
+     "to": 11.6,
+     "left": 4.07,
+     "mid": null,
+     "right": 4.94,
+     "page": 37,
+     "building": 1308690752
+    },
+    {
+     "unit": "1.02 front",
+     "from": 8.6,
+     "to": 22.2,
+     "left": 15.09,
+     "mid": null,
+     "right": 15.05,
+     "page": 38,
+     "building": 554501325,
+     "depth": 1.5
+    },
+    {
+     "unit": "1.02",
+     "from": 0,
+     "to": 40,
+     "left": 12.8,
+     "mid": null,
+     "right": null,
+     "page": 6,
+     "building": 554501325,
+     "scaled": true
+    },
+    {
+     "unit": "1.03 tower NW",
+     "from": 22.0,
+     "to": 31.7,
+     "left": 30.74,
+     "mid": null,
+     "right": null,
+     "page": 38,
+     "building": 448924553,
+     "depth": 9.5
+    },
+    {
+     "unit": "1.03 tower SE",
+     "from": 59.1,
+     "to": 69.6,
+     "left": null,
+     "mid": null,
+     "right": 30.91,
+     "page": 38,
+     "building": 448924553,
+     "depth": 9.5
+    },
+    {
+     "unit": "1.03 gable",
+     "from": 41.3,
+     "to": 49.6,
+     "left": null,
+     "mid": 23.21,
+     "right": null,
+     "page": 38,
+     "building": 448924553,
+     "depth": 2
+    },
+    {
+     "unit": "1.03",
+     "from": 0,
+     "to": 120,
+     "left": null,
+     "mid": 18.5,
+     "right": null,
+     "page": 6,
+     "building": 448924553,
+     "scaled": true
+    },
+    {
+     "unit": "1.04",
+     "from": 71.7,
+     "to": 99,
+     "left": 13.33,
+     "mid": null,
+     "right": 14.4,
+     "page": 38,
+     "building": 554501326
+    }
+   ],
+   "on_scan": true
+  },
+  {
+   "sector": "Portal de Belén",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 7,
+   "line": [
+    [
+     113.8,
+     -48.5
+    ],
+    [
+     122.5,
+     -70.6
+    ]
+   ],
+   "length": 22.84,
+   "rise": -0.89,
+   "depth": 14,
+   "units": [
+    {
+     "unit": "2.01",
+     "from": 0,
+     "to": 6.2,
+     "left": 7.19,
+     "mid": 7.29,
+     "right": 7.23,
+     "page": 39,
+     "note": "Text repeats sector 3 values; the drawing gives these."
+    },
+    {
+     "unit": "2.02",
+     "from": 6.2,
+     "to": 22.84,
+     "left": 8.15,
+     "mid": 8.4,
+     "right": 8.64,
+     "page": 40,
+     "note": "Text repeats sector 3 values; the drawing gives these."
+    }
+   ]
+  },
+  {
+   "sector": "Portal de Carrizos",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 7,
+   "line": [
+    [
+     109.2,
+     -69.5
+    ],
+    [
+     74.4,
+     -93.2
+    ]
+   ],
+   "length": 46.56,
+   "rise": -2.22,
+   "depth": 15,
+   "units": [
+    {
+     "unit": "3.01",
+     "from": 0,
+     "to": 14.9,
+     "left": 6.81,
+     "mid": 7.14,
+     "right": 7.63,
+     "page": 41
+    },
+    {
+     "unit": "3.02",
+     "from": 14.9,
+     "to": 26.4,
+     "left": 6.83,
+     "mid": 6.99,
+     "right": 7.2,
+     "page": 41,
+     "note": "Text gives 6.88/7.41/8.33; the drawing gives these."
+    },
+    {
+     "unit": "3.03",
+     "from": 26.4,
+     "to": 46.56,
+     "left": 7.2,
+     "mid": 7.65,
+     "right": 8.33,
+     "page": 41,
+     "note": "Text gives 6.88 on the left; the drawing says 7.20."
+    }
+   ]
+  },
+  {
+   "sector": "Compañía de Jesús",
+   "source": "Informe_Plaza_de_Armas.pdf",
+   "page": 8,
+   "line": [
+    [
+     74.5,
+     -107.2
+    ],
+    [
+     24.1,
+     -137.6
+    ]
+   ],
+   "length": 58.85,
+   "rise": -0.57,
+   "depth": 20,
+   "units": [
+    {
+     "unit": "4.01",
+     "from": 0,
+     "to": 9.2,
+     "left": 9.29,
+     "mid": null,
+     "right": null,
+     "page": 43,
+     "note": "Text gives 4.07/4.51/5.25; the drawing says 9.29."
+    },
+    {
+     "unit": "4.02 tower NE",
+     "from": 9.2,
+     "to": 15.9,
+     "left": 34.25,
+     "mid": null,
+     "right": null,
+     "page": 43,
+     "building": 23799161,
+     "depth": 6.5
+    },
+    {
+     "unit": "4.02 tower SW",
+     "from": 27.7,
+     "to": 34.4,
+     "left": null,
+     "mid": null,
+     "right": 34.47,
+     "page": 43,
+     "building": 23799161,
+     "depth": 6.5
+    },
+    {
+     "unit": "4.02 front",
+     "from": 15.9,
+     "to": 27.7,
+     "left": null,
+     "mid": 23.69,
+     "right": null,
+     "page": 43,
+     "building": 23799161,
+     "depth": 3
+    },
+    {
+     "unit": "4.02 nave",
+     "from": 9.2,
+     "to": 34.4,
+     "left": null,
+     "mid": 18.5,
+     "right": null,
+     "page": 43,
+     "building": 23799161,
+     "estimated": true,
+     "note": "Not surveyed: satellite roof median."
+    },
+    {
+     "unit": "4.03",
+     "from": 34.4,
+     "to": 42.9,
+     "left": 12.72,
+     "mid": 12.76,
+     "right": 12.87,
+     "page": 44
+    },
+    {
+     "unit": "4.04",
+     "from": 42.9,
+     "to": 58.85,
+     "left": 11.53,
+     "mid": null,
+     "right": 11.71,
+     "page": 44,
+     "note": "Positions in this sector come from the overall drawing on p. 8; photographs confirm the church's 25 m width."
+    }
+   ]
+  },
+  {
+   "sector": "Calle del Medio SE",
+   "source": "Calle_Del_Medio.pdf",
+   "page": 4,
+   "line": [
+    [
+     -62.4,
+     -71.9
+    ],
+    [
+     -106.8,
+     -105.5
+    ]
+   ],
+   "length": 56.17,
+   "rise": 2.23,
+   "depth": 10,
+   "units": [
+    {
+     "unit": "M1.01",
+     "from": 0,
+     "to": 15.8,
+     "left": 7.1,
+     "mid": 6.98,
+     "right": 6.76,
+     "page": 10
+    },
+    {
+     "unit": "M1.02",
+     "from": 15.8,
+     "to": 28,
+     "left": 7.1,
+     "mid": 6.89,
+     "right": null,
+     "page": 10
+    },
+    {
+     "unit": "M1.03",
+     "from": 28,
+     "to": 56.17,
+     "left": 7.29,
+     "mid": 6.53,
+     "right": 6.28,
+     "page": 10
+    }
+   ],
+   "near": -2
+  },
+  {
+   "sector": "Calle del Medio NW",
+   "source": "Calle_Del_Medio.pdf",
+   "page": 4,
+   "line": [
+    [
+     -112.5,
+     -101.5
+    ],
+    [
+     -66.9,
+     -67.1
+    ]
+   ],
+   "length": 55.7,
+   "rise": -2.09,
+   "depth": 10,
+   "units": [
+    {
+     "unit": "M2.01a",
+     "from": 0,
+     "to": 7.4,
+     "left": 11.03,
+     "mid": null,
+     "right": null,
+     "page": 12
+    },
+    {
+     "unit": "M2.01b",
+     "from": 7.4,
+     "to": 29,
+     "left": null,
+     "mid": 7.71,
+     "right": null,
+     "page": 12,
+     "note": "Right value printed as 6.34 contradicts the slope (8.34 fits), so it is unused."
+    },
+    {
+     "unit": "M2.02",
+     "from": 29,
+     "to": 55.7,
+     "left": 7.06,
+     "mid": 7.45,
+     "right": 7.3,
+     "page": 12
+    }
+   ],
+   "near": -2
+  },
+  {
+   "sector": "Portal de la Compañía",
+   "source": "photographs",
+   "page": null,
+   "line": [
+    [
+     19.8,
+     -132.1
+    ],
+    [
+     -11.3,
+     -151.9
+    ]
+   ],
+   "length": 36.87,
+   "rise": 0,
+   "depth": 14,
+   "unsurveyed": true,
+   "units": [
+    {
+     "unit": "10.01",
+     "from": 0,
+     "to": 36.87,
+     "left": 11.3,
+     "mid": 11.3,
+     "right": 11.3,
+     "front": {
+      "depth": 3,
+      "left": 7.9
+     },
+     "page": null,
+     "estimated": true,
+     "note": "Not in the survey: line from OpenStreetMap, heights by eye from a photograph."
+    }
+   ]
+  }
+ ]
+}

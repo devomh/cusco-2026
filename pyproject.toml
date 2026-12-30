@@ -1,0 +1,19 @@
+[project]
+name = "cusco-pipeline"
+version = "0.1.0"
+description = "Builds the walkable Cusco world from open geodata"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "mapbox-earcut>=2.1.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pyproj>=3.8.0",
+    "rasterio>=1.5.2",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "trimesh>=5.2.6",
+]
+
+[tool.uv]
+package = false

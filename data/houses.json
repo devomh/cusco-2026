@@ -1,0 +1,8 @@
+{
+  "note": "Houses that stand in the photographs but are missing on both maps. Corners in metres east and north of the origin; the street side is measured, the depth is a guess.",
+  "houses": [
+    {"id": "p1", "what": "Calle Loreto, the rest of the first house on the left", "photos": ["Calle Loreto, Cusco.jpg"], "corners": [[95.5, -122.7], [101.0, -131.0], [106.8, -127.1], [101.3, -118.8]]},
+    {"id": "p2", "what": "Calle Loreto 125", "photos": ["Calle Loreto N° 125 (fachada), núcleo histórico.jpg"], "corners": [[101.0, -131.0], [115.0, -152.2], [120.8, -148.3], [106.8, -127.1]]},
+    {"id": "p3", "what": "Córdoba del Tucumán, adobe house across from the Museo Inka's yard", "photos": ["Strato Córdoba del Tucumán (Kusko) 01.jpg"], "corners": [[93.9, 81.4], [111.4, 92.0], [115.0, 86.0], [97.5, 75.4]]}
+  ]
+}

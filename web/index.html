@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Cusco: Plaza de Armas</title>
+    <script>
+      // The language comes first, so that nothing flickers: the one chosen here before, or that of the browser.
+      var chosen = null;
+      try { chosen = localStorage.getItem("language"); } catch (e) {}
+      document.documentElement.lang = chosen || (/^es/i.test(navigator.language) ? "es" : "en");
+    </script>
+    <script>
+      // Night in Peru (five hours behind UTC all year), from six to six: the page opens at night. "late" stays, "night" changes with the button.
+      var hour = Math.floor(Date.now() / 3600e3 - 5) % 24;
+      if (hour >= 18 || hour < 6) document.documentElement.classList.add("night", "late");
+    </script>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: #b8d1eb; font: 16px system-ui, sans-serif; color: #fff; }
+      body { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+      #view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; touch-action: none; }
+      .hud { position: fixed; padding: 6px 10px; border-radius: 6px; background: #222a; pointer-events: none; }
+      #place { left: max(20px, env(safe-area-inset-left)); bottom: 16px; font-size: 22px; }
+      #place:empty { display: none; }
+      html[lang="es"] [lang="en"], html[lang="en"] [lang="es"] { display: none; }
+      [hidden] { display: none !important; }
+      button { user-select: none; -webkit-user-select: none; }
+      kbd { font: inherit; }
+      .touch kbd { display: none; }
+      #help { text-wrap: balance; max-width: 560px; right: max(20px, env(safe-area-inset-right)); bottom: 16px; text-align: right; font-size: 11px; line-height: 1.4; }
+      #help summary { cursor: pointer; pointer-events: auto; }
+      #help a { color: inherit; pointer-events: auto; }
+      #cover:not([hidden]) ~ #help .keys, .touch #help .keys, .touch #cover .keys, html:not(.touch) #cover .thumbs { display: none; }
+
+      /* The cover: a picture of the first view while loading, then only the title and the button over the real one. */
+      #cover { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 20px; text-align: center; pointer-events: none; text-shadow: 0 1px 8px #000a; }
+      #cover[hidden] { display: none; }
+      #cover::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#0006, #0006), url(/cover.webp) center / cover; transition: opacity 0.8s; }
+      .late #cover::before { background-image: linear-gradient(#0003, #0003), url(/cover-night.webp); }
+      #cover.ready::before { opacity: 0; }
+      #cover.ready { background: #0004; }
+      #cover h1 { margin: 0; font-size: clamp(44px, 9vw, 84px); line-height: 1; }
+      #cover p { margin: 0; max-width: 44em; line-height: 1.45; }
+      #cover progress { width: min(320px, 80vw); height: 8px; accent-color: #f4c95d; }
+      #cover.ready progress, #cover.failed progress { display: none; }
+      #start { padding: 14px 30px; border: 0; border-radius: 10px; background: #f4c95d; color: #222; font: inherit; font-weight: 600; cursor: pointer; pointer-events: auto; }
+      #start:disabled { background: #222c; color: #fff; font-weight: 400; cursor: default; }
+
+      #cover .more { display: none; gap: 10px; }
+      #cover.ready .more { display: flex; }
+      #cover .more button, #cover .language { padding: 8px 18px; border: 1px solid #fffa; border-radius: 10px; background: #2229; color: #fff; font: inherit; cursor: pointer; pointer-events: auto; }
+      #goto { display: none; position: fixed; right: calc(12px + env(safe-area-inset-right)); top: calc(12px + env(safe-area-inset-top)); padding: 10px 16px; border: 0; border-radius: 8px; background: #222c; color: #fff; font: inherit; }
+      .touch #cover[hidden] ~ #goto { display: block; }
+
+      #places { box-sizing: border-box; width: min(400px, 100vw); max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: #1e2428f2; color: #fff; overflow: hidden; }
+      #places[open] { display: flex; flex-direction: column; }
+      #places::backdrop { background: #0005; }
+      #places form { display: flex; gap: 8px; padding: calc(14px + env(safe-area-inset-top)) 14px 10px calc(14px + env(safe-area-inset-left)); }
+      #places form button { width: 44px; border: 0; border-radius: 8px; background: #fff2; color: #fff; font: inherit; cursor: pointer; }
+      #search { flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid #fff5; border-radius: 8px; background: #0004; color: #fff; font: inherit; }
+      #list { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 0 14px calc(20px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left)); }
+      #list h2 { margin: 16px 0 6px; font-size: 13px; font-weight: 600; color: #f4c95d; }
+      #list button { display: block; width: 100%; padding: 10px; border: 0; border-radius: 8px; background: none; color: #fff; font: inherit; text-align: left; cursor: pointer; }
+      #list button:hover, #list button:focus-visible, #list.searching section:not([hidden]) button.first { background: #fff2; }
+      #list small { display: block; color: #cfd6da; }
+      #list [hidden] { display: none; }
+      #places .foot { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 14px calc(12px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left)); }
+      #places .foot button { flex: 1 0 auto; padding: 10px; border: 1px solid #fff5; border-radius: 8px; background: none; color: #fff; font: inherit; cursor: pointer; }
+
+      /* The layer for reporting flaws (src/grid.ts). */
+      #readout, #cross { display: none; position: fixed; left: 50%; }
+      .grid #readout { display: block; top: calc(64px + env(safe-area-inset-top)); translate: -50%; padding: 8px 14px; border: 0; border-radius: 8px; background: #222d; color: #fff; font: inherit; font-size: 13px; white-space: nowrap; }
+      #readout b { display: block; font-size: 20px; color: #ffd91a; }
+      .grid #cross { display: block; top: 50%; width: 22px; height: 22px; margin: -11px; background: linear-gradient(#ffd91a, #ffd91a) center / 2px 100% no-repeat, linear-gradient(#ffd91a, #ffd91a) center / 100% 2px no-repeat; pointer-events: none; }
+      .touch.grid #help { display: none; }
+      html:not(.grid) .marking { display: none; }
+      #cover:not([hidden]) ~ #readout, #cover:not([hidden]) ~ #cross { display: none; }
+
+      @media (max-height: 500px) { /* a phone on its side: the buttons scroll along, or no room is left for the list */
+        #places[open] { display: block; overflow-y: auto; }
+        #places form { position: sticky; top: 0; z-index: 1; background: #1e2428; }
+        #list { overflow: visible; }
+      }
+
+      /* The tour: a bar with the next stop, and the note on the place at hand (src/tour.ts). */
+      #tour { position: fixed; left: 50%; top: 16px; translate: -50%; padding: 10px 16px; border-radius: 10px; background: #222d; text-align: center; }
+      #tour p { display: flex; justify-content: center; align-items: center; gap: 7px; margin: 0; white-space: nowrap; }
+      #tour b { overflow: hidden; text-overflow: ellipsis; }
+      #tour .arrow { flex: none; font-size: 20px; line-height: 1; color: #f4c95d; }
+      #tour .arrow { transform: rotate(-90deg); }
+      #tour .count, #tour .far { color: #cfd6da; }
+      #tour div { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }
+      #tour button, #note .close { padding: 6px 12px; border: 0; border-radius: 6px; background: #fff2; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+      #note { position: fixed; left: max(20px, env(safe-area-inset-left)); bottom: 66px; width: min(400px, calc(100vw - 40px)); pointer-events: none; }
+      #note .title { padding: 8px 14px; border: 0; border-radius: 8px; background: #222c; color: #fff; font: inherit; cursor: pointer; pointer-events: auto; }
+      #note i { display: inline-block; width: 1.3em; margin-right: 4px; border-radius: 50%; background: #f4c95d; color: #222; font: bold 14px/1.3em Georgia, serif; text-align: center; }
+      #note > div { display: none; box-sizing: border-box; max-height: calc(100vh - 190px); overflow-y: auto; padding: 16px 18px; border-radius: 10px; background: #1e2428ee; pointer-events: auto; user-select: text; -webkit-user-select: text; }
+      #note.open > div { display: block; }
+      #note.open .title { display: none; }
+      #note .close { float: right; margin: -4px -6px 4px 8px; padding: 6px 10px; }
+      #note h2 { margin: 0; font-size: 20px; color: #f4c95d; }
+      #note small { color: #cfd6da; }
+      #note p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; }
+      #note > div > kbd { display: block; margin-top: 8px; font-size: 12px; color: #cfd6da; }
+      .touch #note > div > kbd { display: none; }
+      /* What a poster says (src/hunt.ts), in its place. */
+      #clue { position: fixed; left: max(20px, env(safe-area-inset-left)); bottom: 66px; box-sizing: border-box; width: min(400px, calc(100vw - 40px)); padding: 16px 18px; border: 3px solid #19e3ff; border-radius: 10px; background: #0d0913f2; box-shadow: 0 0 22px #d6107e; user-select: text; -webkit-user-select: text; }
+      #clue h2 { margin: 2px 0 0; font: 900 26px/1.1 "Arial Black", Impact, system-ui, sans-serif; background: linear-gradient(#ffe21f, #ff8a12, #ff1f7a); background-clip: text; -webkit-background-clip: text; color: transparent; }
+      #clue small { color: #19e3ff; }
+      #clue p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; }
+      #clue kbd { display: block; margin-top: 8px; font-size: 12px; color: #cfd6da; }
+      #clue .close { float: right; margin: -4px -6px 4px 8px; padding: 6px 10px; border: 0; border-radius: 6px; background: #fff2; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
+      #clue:not([hidden]) ~ #note, #cover:not([hidden]) ~ #clue, .touch.grid #clue { display: none; }
+      .touch #clue { left: calc(12px + env(safe-area-inset-left)); right: calc(12px + env(safe-area-inset-right)); top: calc(56px + env(safe-area-inset-top)); bottom: auto; width: auto; max-height: 44vh; overflow-y: auto; }
+      .touch #tour:not([hidden]) ~ #clue { top: calc(152px + env(safe-area-inset-top)); }
+      .touch #clue kbd, .touch #clue:not([hidden]) ~ #help, .touch #note.open:not([hidden]) ~ #help { display: none; } /* it would lie over the cross that closes them */
+      #cover:not([hidden]) ~ #tour, #cover:not([hidden]) ~ #note, .touch.grid #tour, .touch.grid #note { display: none; }
+      .touch #tour { left: calc(12px + env(safe-area-inset-left)); top: calc(56px + env(safe-area-inset-top)); translate: none; max-width: calc(100vw - 150px); padding: 8px 12px; font-size: 14px; text-align: left; }
+      .touch #tour div, .touch #tour p { justify-content: flex-start; }
+      .touch #note { left: calc(12px + env(safe-area-inset-left)); right: calc(12px + env(safe-area-inset-right)); top: calc(56px + env(safe-area-inset-top)); bottom: auto; width: auto; }
+      .touch #tour:not([hidden]) ~ #note { top: calc(152px + env(safe-area-inset-top)); }
+      .touch #note.open > div { max-height: 38vh; }
+      @media (orientation: landscape) {
+        .touch #tour { max-width: 40vw; }
+        .touch #note, .touch #tour:not([hidden]) ~ #note { left: auto; top: calc(108px + env(safe-area-inset-top)); width: min(400px, 46vw); text-align: right; }
+        .touch #note > div { text-align: left; }
+        .touch #note.open > div { max-height: calc(100vh - 124px); }
+      }
+
+      #veil { position: fixed; inset: 0; background: #b8d1eb; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+      #veil.closed { opacity: 1; }
+      .night #veil, .night body { background: #0a0f1e; }
+      .night .dusk, html:not(.night) .dawn { display: none; }
+
+      /* The stick rests in the corner and jumps to wherever the left thumb lands. */
+      #stick { position: fixed; display: none; left: calc(84px + env(safe-area-inset-left)); top: calc(100% - 96px - env(safe-area-inset-bottom)); width: 96px; height: 96px; margin: -48px; box-sizing: border-box; border: 2px solid #fff9; border-radius: 50%; background: #2223; opacity: 0.6; pointer-events: none; }
+      #stick::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px; border-radius: 50%; background: #fffb; transform: translate(var(--x, 0), var(--y, 0)); }
+      #stick.held { opacity: 1; }
+      #stick.running::after { background: #f4c95d; }
+      .touch #stick { display: block; }
+      .touch #cover:not([hidden]) ~ #stick { display: none; }
+      .touch #place { bottom: auto; top: calc(12px + env(safe-area-inset-top)); left: calc(12px + env(safe-area-inset-left)); max-width: 60vw; font-size: 17px; }
+      .touch #help { bottom: auto; top: calc(64px + env(safe-area-inset-top)); right: calc(12px + env(safe-area-inset-right)); max-width: min(560px, 80vw); max-height: 60vh; overflow: auto; font-size: 12px; pointer-events: auto; }
+      .touch #help summary { padding: 4px; }
+      @media (prefers-reduced-motion: reduce) { #cover::before, #veil { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <main id="cover">
+      <h1>Cusco</h1>
+      <p><span lang="en">Walk the Plaza de Armas and the streets around it</span><span lang="es">Recorre la Plaza de Armas y las calles que la rodean</span></p>
+      <progress id="bar" max="1" value="0" aria-label="Loading"></progress>
+      <button id="start" disabled>Loading…</button>
+      <div class="more">
+        <button class="guide"><span lang="en">Guided tour</span><span lang="es">Visita guiada</span></button>
+        <button class="choose"><span lang="en">Choose a place</span><span lang="es">Elegir un lugar</span></button>
+      </div>
+      <p class="keys"><span lang="en">WASD or arrows to walk, mouse to look, Shift to run, G to go to a place, T for the tour, Esc to pause</span><span lang="es">WASD o flechas para caminar, ratón para mirar, Mayús para correr, G para ir a un lugar, T para la visita guiada, Esc para pausar</span></p>
+      <p class="thumbs"><span lang="en">Left thumb walks, right thumb looks around. Push further to run.</span><span lang="es">El pulgar izquierdo camina y el derecho mira. Empuja más para correr.</span></p>
+      <button class="language"><span lang="en">Español</span><span lang="es">English</span></button>
+    </main>
+    <div id="stick"></div>
+    <div id="place" class="hud"></div>
+    <button id="goto" class="choose"><span lang="en">Go to…</span><span lang="es">Ir a…</span></button>
+    <dialog id="places" aria-label="Go to a place">
+      <form><input id="search" type="search" placeholder="Street or building" aria-label="Street or building" autocomplete="off" spellcheck="false" enterkeyhint="go" /><button type="button" class="close" aria-label="Close">✕</button></form>
+      <div id="list"></div>
+      <div class="foot">
+        <button class="guide" type="button"><span lang="en">Guided tour</span><span lang="es">Visita guiada</span><kbd> (T)</kbd></button>
+        <button class="language" type="button"><span lang="en">Español</span><span lang="es">English</span></button>
+        <button id="dusk" type="button"><span class="dusk"><span lang="en">Night</span><span lang="es">Noche</span></span><span class="dawn"><span lang="en">Day</span><span lang="es">Día</span></span><kbd> (L)</kbd></button>
+        <button id="layer" type="button"><span lang="en">Grid for reporting flaws</span><span lang="es">Cuadrícula para señalar errores</span><kbd> (C)</kbd></button>
+      </div>
+    </dialog>
+    <section id="tour" hidden>
+      <p><span class="arrow">➤</span><span class="count"></span><b></b><span class="far"></span></p>
+      <div><button class="jump"><span lang="en">Take me there</span><span lang="es">Llévame</span><kbd> (N)</kbd></button><button class="end"><span lang="en">End tour</span><span lang="es">Terminar</span><kbd> (T)</kbd></button></div>
+    </section>
+    <article id="clue" aria-live="polite" hidden>
+      <button class="close" aria-label="Close">✕</button>
+      <small></small>
+      <h2></h2>
+      <p></p>
+      <kbd><span lang="en">E puts it away</span><span lang="es">E lo guarda</span></kbd>
+    </article>
+    <article id="note" aria-live="polite" hidden>
+      <button class="title"><i>i</i> <b></b><kbd> (E)</kbd></button>
+      <div>
+        <button class="close" aria-label="Close">✕</button>
+        <h2></h2>
+        <small></small>
+        <p></p>
+        <kbd><span lang="en">E closes this note</span><span lang="es">E cierra esta nota</span></kbd>
+      </div>
+    </article>
+    <button id="readout"><b></b><span></span></button>
+    <div id="cross"></div>
+    <div id="veil"></div>
+    <div id="help" class="hud">
+      <span class="keys"><span lang="en">WASD or arrows to walk, Shift to run, G to go to a place, T for the tour, L for night, Esc to release the mouse</span><span lang="es">WASD o flechas para caminar, Mayús para correr, G para ir a un lugar, T para la visita guiada, L para la noche, Esc para soltar el ratón</span><span class="marking"><br /><span lang="en">Click to pin what the cross points at and copy it, C to close the grid</span><span lang="es">Clic para marcar lo que señala la cruz y copiarlo, C para cerrar la cuadrícula</span></span></span>
+      <details><summary><span lang="en">Credits</span><span lang="es">Créditos</span></summary>
+      Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
+      Heights and extra footprints: Google Open Buildings (CC BY 4.0), Microsoft (ODbL), via Overture Maps.
+      Plaza measurements: Municipalidad del Cusco.
+      Cathedral based on <a href="https://sketchfab.com/3d-models/catedral-del-cusco-e5b3043994e648a2a7b49fdd37de74ce">“Catedral del Cusco”</a>
+      by Industrial-Drones, Julio Durand (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and simplified).
+      Materials and sky: Poly Haven (CC0). Terrain: Copernicus DEM © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.
+      GEDTM30 by OpenGeoHub (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), original data supplied by JAXA's AW3D (© JAXA), NASADEM by NASA; averaged and adjusted.
+      Source and licences: <a href="https://github.com/devomh/cusco-2026">GitHub</a>, <a href="licenses.md">bundled software</a>.
+      Tour notes written from the Wikipedia articles on each place, named in <a href="https://github.com/devomh/cusco-2026/blob/main/web/src/tour-stops.ts">the source</a>.
+      Hills: contains modified Copernicus Sentinel-2 data 2025.
+      </details>
+    </div>
+    <script>
+      // Plain and separate, so that it also speaks up in browsers too old for the program itself.
+      if (matchMedia("(pointer: coarse)").matches) document.documentElement.classList.add("touch");
+      window.failed = function (event) {
+        var cover = document.querySelector("#cover"), start = document.querySelector("#start");
+        if (cover.className) return;
+        console.error(event.reason || event.message);
+        cover.className = "failed";
+        var es = document.documentElement.lang === "es";
+        cover.querySelector("p").textContent = es ? "No se pudo cargar la ciudad. Revisa la conexión o prueba con un navegador más reciente." : "The city could not be loaded. Check the connection, or try a newer browser.";
+        start.textContent = es ? "Reintentar" : "Try again";
+        start.disabled = false;
+        start.onclick = function () { location.reload(); };
+      };
+      addEventListener("error", window.failed);
+      addEventListener("unhandledrejection", window.failed);
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
